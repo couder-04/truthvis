@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "C",
+    "bar C",
+    "Bar C",
+    "category C",
+    "Category C"
+  ],
+  "answer": "C",
+  "answer_type": "category",
+  "difficulty": "hard",
+  "facts": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "clutter": 2,
+    "colors": [
+      [
+        52,
+        168,
+        176
+      ],
+      [
+        138,
+        72,
+        176
+      ],
+      [
+        150,
+        164,
+        86
+      ],
+      [
+        48,
+        86,
+        78
+      ],
+      [
+        196,
+        84,
+        92
+      ],
+      [
+        46,
+        78,
+        168
+      ]
+    ],
+    "font_size": 10,
+    "footnote": "Internal draft",
+    "query_category": "C",
+    "rotation": 28,
+    "title": "Survey counts",
+    "values": [
+      9,
+      87,
+      91,
+      74,
+      82,
+      78
+    ],
+    "y_max": 100
+  },
+  "family": "bar",
+  "id": "tv-42-0016",
+  "image": "images/tv-42-0016.png",
+  "index": 16,
+  "pixel_check": true,
+  "question": "Which bar is the tallest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0016.json",
+  "template": "bar_tallest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

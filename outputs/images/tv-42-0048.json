@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "South",
+    "slice South",
+    "Slice South",
+    "category South",
+    "Category South"
+  ],
+  "answer": "South",
+  "answer_type": "category",
+  "difficulty": "hard",
+  "facts": {
+    "categories": [
+      "North",
+      "South",
+      "East",
+      "West",
+      "Central",
+      "Coast"
+    ],
+    "clutter": 2,
+    "colors": [
+      [
+        46,
+        78,
+        168
+      ],
+      [
+        52,
+        168,
+        176
+      ],
+      [
+        138,
+        72,
+        176
+      ],
+      [
+        150,
+        164,
+        86
+      ],
+      [
+        48,
+        86,
+        78
+      ],
+      [
+        196,
+        84,
+        92
+      ]
+    ],
+    "font_size": 10,
+    "footnote": "Internal draft",
+    "rotation": 28,
+    "startangle": 196,
+    "title": "Site totals",
+    "values": [
+      32,
+      40,
+      24,
+      20,
+      28,
+      36
+    ]
+  },
+  "family": "pie",
+  "id": "tv-42-0048",
+  "image": "images/tv-42-0048.png",
+  "index": 48,
+  "pixel_check": true,
+  "question": "Which slice is the largest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0048.json",
+  "template": "pie_largest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

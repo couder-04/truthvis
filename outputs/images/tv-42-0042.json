@@ -1,0 +1,132 @@
+{
+  "aliases": [
+    "yes",
+    "Yes",
+    "true",
+    "True"
+  ],
+  "answer": "yes",
+  "answer_type": "boolean",
+  "difficulty": "hard",
+  "facts": {
+    "clutter": 2,
+    "font_size": 12,
+    "objects": [
+      {
+        "color": [
+          20,
+          140,
+          150
+        ],
+        "color_name": "teal",
+        "h": 58,
+        "id": "A",
+        "shape": "triangle",
+        "w": 58,
+        "x": 122,
+        "y": 209
+      },
+      {
+        "color": [
+          36,
+          92,
+          210
+        ],
+        "color_name": "blue",
+        "h": 58,
+        "id": "B",
+        "shape": "circle",
+        "w": 58,
+        "x": 498,
+        "y": 201
+      },
+      {
+        "color": [
+          30,
+          150,
+          70
+        ],
+        "color_name": "green",
+        "h": 48,
+        "id": "D0",
+        "shape": "triangle",
+        "w": 48,
+        "x": 20,
+        "y": 20
+      },
+      {
+        "color": [
+          210,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 48,
+        "id": "D1",
+        "shape": "square",
+        "w": 48,
+        "x": 440,
+        "y": 20
+      },
+      {
+        "color": [
+          220,
+          130,
+          30
+        ],
+        "color_name": "orange",
+        "h": 48,
+        "id": "D2",
+        "shape": "square",
+        "w": 48,
+        "x": 320,
+        "y": 260
+      },
+      {
+        "color": [
+          130,
+          50,
+          180
+        ],
+        "color_name": "purple",
+        "h": 48,
+        "id": "D3",
+        "shape": "circle",
+        "w": 48,
+        "x": 140,
+        "y": 80
+      },
+      {
+        "color": [
+          30,
+          150,
+          70
+        ],
+        "color_name": "green",
+        "h": 48,
+        "id": "D4",
+        "shape": "triangle",
+        "w": 48,
+        "x": 380,
+        "y": 380
+      }
+    ],
+    "query_a": "A",
+    "query_b": "B",
+    "relation": "left_of",
+    "title": "Weekly volume"
+  },
+  "family": "spatial",
+  "id": "tv-42-0042",
+  "image": "images/tv-42-0042.png",
+  "index": 42,
+  "pixel_check": true,
+  "question": "Is the teal triangle to the left of the blue circle?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0042.json",
+  "template": "spatial_relation",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "aliases": [
+    "60",
+    "60.0"
+  ],
+  "answer": "60",
+  "answer_type": "number",
+  "difficulty": "easy",
+  "facts": {
+    "clutter": 0,
+    "digital": true,
+    "font_size": 15,
+    "footnote": "",
+    "title": "Regional output",
+    "value": 60
+  },
+  "family": "gauge",
+  "id": "tv-42-0011",
+  "image": "images/tv-42-0011.png",
+  "index": 11,
+  "pixel_check": true,
+  "question": "What value does the gauge show?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0011.json",
+  "template": "gauge_read",
+  "tolerance": {
+    "atol": 2.0,
+    "rtol": 0.0
+  }
+}

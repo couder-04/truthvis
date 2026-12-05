@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "North",
+    "slice North",
+    "Slice North",
+    "category North",
+    "Category North"
+  ],
+  "answer": "North",
+  "answer_type": "category",
+  "difficulty": "easy",
+  "facts": {
+    "categories": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "clutter": 0,
+    "colors": [
+      [
+        255,
+        127,
+        14
+      ],
+      [
+        44,
+        160,
+        44
+      ],
+      [
+        214,
+        39,
+        40
+      ],
+      [
+        148,
+        103,
+        189
+      ]
+    ],
+    "font_size": 14,
+    "footnote": "",
+    "rotation": 0,
+    "startangle": 163,
+    "title": "Weekly volume",
+    "values": [
+      40,
+      30,
+      10,
+      20
+    ]
+  },
+  "family": "pie",
+  "id": "tv-42-0041",
+  "image": "images/tv-42-0041.png",
+  "index": 41,
+  "pixel_check": true,
+  "question": "Which slice is the largest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0041.json",
+  "template": "pie_largest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

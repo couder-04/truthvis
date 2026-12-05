@@ -1,0 +1,127 @@
+{
+  "aliases": [
+    "1",
+    "1.0"
+  ],
+  "answer": "1",
+  "answer_type": "number",
+  "difficulty": "easy",
+  "facts": {
+    "clutter": 0,
+    "font_size": 14,
+    "objects": [
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 46,
+        "shape": "circle",
+        "w": 46,
+        "x": 252,
+        "y": 252
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 46,
+        "shape": "square",
+        "w": 46,
+        "x": 252,
+        "y": 194
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 46,
+        "shape": "square",
+        "w": 46,
+        "x": 20,
+        "y": 78
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 46,
+        "shape": "triangle",
+        "w": 46,
+        "x": 310,
+        "y": 136
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 46,
+        "shape": "square",
+        "w": 46,
+        "x": 310,
+        "y": 20
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 46,
+        "shape": "square",
+        "w": 46,
+        "x": 20,
+        "y": 20
+      },
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 46,
+        "shape": "circle",
+        "w": 46,
+        "x": 484,
+        "y": 78
+      }
+    ],
+    "query_color": [
+      36,
+      160,
+      70
+    ],
+    "query_color_name": "green",
+    "query_shape": "triangle",
+    "title": "Cycle index"
+  },
+  "family": "count",
+  "id": "tv-42-0043",
+  "image": "images/tv-42-0043.png",
+  "index": 43,
+  "pixel_check": true,
+  "question": "How many green triangles are in the image?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0043.json",
+  "template": "count_objects",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

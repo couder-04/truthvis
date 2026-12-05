@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>TruthVis dashboard</title>
+<style>
+  body { font-family: Georgia, "DejaVu Serif", serif; margin: 32px auto; max-width: 1100px; color: #1c1915; background: #f7f4ee; }
+  h1 { font-weight: 600; letter-spacing: -0.03em; }
+  .lede { font-size: 1.05rem; max-width: 46rem; }
+  .stats { display: flex; gap: 16px; flex-wrap: wrap; }
+  .stat { background: white; border: 1px solid #e2d9cc; padding: 14px 18px; min-width: 180px; }
+  .stat b { display: block; font-size: 1.6rem; }
+  table { border-collapse: collapse; background: white; width: 100%; }
+  th, td { border: 1px solid #e2d9cc; padding: 8px 10px; text-align: center; vertical-align: middle; }
+  th { background: #efe8dc; }
+  td.good { background: #e5f2e5; }
+  td.mid { background: #f8efd4; }
+  td.bad { background: #f8e2dc; }
+  td span { color: #555; font-size: 0.85rem; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+  figure { margin: 0; background: white; border: 1px solid #e2d9cc; }
+  img { width: 100%; height: auto; display: block; background: white; }
+  figcaption { padding: 8px 10px; font-family: "DejaVu Sans", sans-serif; font-size: 0.82rem; line-height: 1.35; }
+  code { font-family: "DejaVu Sans Mono", monospace; }
+  .note { font-family: "DejaVu Sans", sans-serif; font-size: 0.9rem; color: #444; }
+</style>
+</head>
+<body>
+<h1>TruthVis</h1>
+<p class="lede">Accuracy of <code>mock</code> (mock-pixel-1) on synthetic visual questions with checked answers.</p>
+<div class="stats">
+  <div class="stat"><b>80.0%</b>with image (40/50)</div>
+  <div class="stat"><b>18.0%</b>no-image baseline (9/50)</div>
+</div>
+<p class="note">Graph oracle 50/50. Pixel oracle 40/40. Templates 9, difficulties 3, near-duplicates 0.</p>
+<h2>Template × difficulty</h2>
+<table>
+<thead><tr><th>Template</th><th>easy</th><th>medium</th><th>hard</th></tr></thead>
+<tbody>
+<tr><th>bar_tallest</th><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td></tr><tr><th>bar_shortest</th><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td></tr><tr><th>bar_value</th><td class='good'>1/1<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td></tr><tr><th>line_max</th><td class='bad'>0/2<br><span>0.0%</span></td><td class='bad'>0/2<br><span>0.0%</span></td><td class='bad'>0/2<br><span>0.0%</span></td></tr><tr><th>pie_largest</th><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td></tr><tr><th>table_cell</th><td class='bad'>0/1<br><span>0.0%</span></td><td class='bad'>0/1<br><span>0.0%</span></td><td class='bad'>0/2<br><span>0.0%</span></td></tr><tr><th>gauge_read</th><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td></tr><tr><th>count_objects</th><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td></tr><tr><th>spatial_relation</th><td class='good'>2/2<br><span>100.0%</span></td><td class='good'>1/1<br><span>100.0%</span></td><td class='good'>2/2<br><span>100.0%</span></td></tr>
+</tbody>
+</table>
+<h2>Failure gallery</h2>
+<div class="gallery">
+<figure><img src='../images/tv-42-0000.png' alt='tv-42-0000'><figcaption><strong>tv-42-0000</strong> table_cell / medium<br>Q: What is the value in row South, column Winter?<br>Expected <code>30</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0002.png' alt='tv-42-0002'><figcaption><strong>tv-42-0002</strong> line_max / easy<br>Q: What is the maximum value of series Alpha?<br>Expected <code>70</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0007.png' alt='tv-42-0007'><figcaption><strong>tv-42-0007</strong> line_max / medium<br>Q: What is the maximum value of series Alpha?<br>Expected <code>70</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0008.png' alt='tv-42-0008'><figcaption><strong>tv-42-0008</strong> table_cell / easy<br>Q: What is the value in row East, column Spring?<br>Expected <code>18</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0010.png' alt='tv-42-0010'><figcaption><strong>tv-42-0010</strong> line_max / hard<br>Q: What is the maximum value of series Alpha?<br>Expected <code>55</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0017.png' alt='tv-42-0017'><figcaption><strong>tv-42-0017</strong> table_cell / hard<br>Q: What is the value in row North, column Annual?<br>Expected <code>82</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0027.png' alt='tv-42-0027'><figcaption><strong>tv-42-0027</strong> line_max / easy<br>Q: What is the maximum value of series Alpha?<br>Expected <code>57</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0030.png' alt='tv-42-0030'><figcaption><strong>tv-42-0030</strong> line_max / medium<br>Q: What is the maximum value of series Alpha?<br>Expected <code>59</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0040.png' alt='tv-42-0040'><figcaption><strong>tv-42-0040</strong> table_cell / hard<br>Q: What is the value in row West, column Summer?<br>Expected <code>30</code> got <code>unknown</code></figcaption></figure><figure><img src='../images/tv-42-0047.png' alt='tv-42-0047'><figcaption><strong>tv-42-0047</strong> line_max / hard<br>Q: What is the maximum value of series Alpha?<br>Expected <code>53</code> got <code>unknown</code></figcaption></figure>
+</div>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "diversity_templates": 9,
+  "mutation_ok": true,
+  "ok": true,
+  "oracle_ok": true,
+  "pixel_checked": 40,
+  "repeatability_match": true
+}

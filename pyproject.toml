@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "truthvis"
+version = "0.1.0"
+description = "Synthetic visual tasks with independently verified answers for multimodal evaluation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Parth Tomar" }]
+dependencies = [
+  "google-genai==3.7.0",
+  "matplotlib==3.11.2",
+  "numpy==2.5.5",
+  "pillow==13.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[project.scripts]
+truthvis = "truthvis.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["truthvis*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

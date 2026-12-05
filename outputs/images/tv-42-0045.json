@@ -1,0 +1,30 @@
+{
+  "aliases": [
+    "51",
+    "51.0"
+  ],
+  "answer": "51",
+  "answer_type": "number",
+  "difficulty": "medium",
+  "facts": {
+    "clutter": 1,
+    "digital": false,
+    "font_size": 13,
+    "footnote": "Internal draft",
+    "title": "Scorecard",
+    "value": 51
+  },
+  "family": "gauge",
+  "id": "tv-42-0045",
+  "image": "images/tv-42-0045.png",
+  "index": 45,
+  "pixel_check": true,
+  "question": "What value does the gauge show?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0045.json",
+  "template": "gauge_read",
+  "tolerance": {
+    "atol": 2.0,
+    "rtol": 0.0
+  }
+}

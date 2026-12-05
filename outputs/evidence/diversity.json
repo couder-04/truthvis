@@ -1,0 +1,35 @@
+{
+  "by_difficulty": {
+    "easy": 16,
+    "hard": 18,
+    "medium": 16
+  },
+  "by_family": {
+    "bar": 17,
+    "count": 6,
+    "gauge": 6,
+    "line": 6,
+    "pie": 6,
+    "spatial": 5,
+    "table": 4
+  },
+  "by_template": {
+    "bar_shortest": 6,
+    "bar_tallest": 6,
+    "bar_value": 5,
+    "count_objects": 6,
+    "gauge_read": 6,
+    "line_max": 6,
+    "pie_largest": 6,
+    "spatial_relation": 5,
+    "table_cell": 4
+  },
+  "definition": "A near-duplicate is an identical PNG or an identical scene graph. Thumbnail MAE is reported separately because thin gauges and dense tables can look alike at 32x32 while encoding different answers.",
+  "difficulties_covered": 3,
+  "exact_duplicate_pairs": 0,
+  "identical_scene_graphs": 0,
+  "min_thumbnail_mae": 0.179,
+  "n": 50,
+  "near_duplicate_pairs": 0,
+  "templates_covered": 9
+}

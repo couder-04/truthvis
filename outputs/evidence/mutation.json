@@ -1,0 +1,9 @@
+{
+  "answer_tamper_caught": true,
+  "answer_task": "tv-42-0000",
+  "image_tamper": "replaced the image with a white canvas",
+  "image_tamper_caught": true,
+  "image_task": "tv-42-0001",
+  "ok": true,
+  "pixel_on_tampered_image": null
+}

@@ -1,0 +1,65 @@
+{
+  "aliases": [
+    "70",
+    "70.0"
+  ],
+  "answer": "70",
+  "answer_type": "number",
+  "difficulty": "easy",
+  "facts": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "clutter": 0,
+    "colors": [
+      [
+        23,
+        190,
+        207
+      ],
+      [
+        31,
+        119,
+        180
+      ],
+      [
+        255,
+        127,
+        14
+      ],
+      [
+        44,
+        160,
+        44
+      ]
+    ],
+    "font_size": 14,
+    "footnote": "",
+    "query_category": "D",
+    "rotation": 0,
+    "title": "Regional output",
+    "values": [
+      87,
+      21,
+      46,
+      70
+    ],
+    "y_max": 100
+  },
+  "family": "bar",
+  "id": "tv-42-0005",
+  "image": "images/tv-42-0005.png",
+  "index": 5,
+  "pixel_check": true,
+  "question": "What is the value of category D?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0005.json",
+  "template": "bar_value",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

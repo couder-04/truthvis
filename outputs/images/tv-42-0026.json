@@ -1,0 +1,30 @@
+{
+  "aliases": [
+    "7",
+    "7.0"
+  ],
+  "answer": "7",
+  "answer_type": "number",
+  "difficulty": "hard",
+  "facts": {
+    "clutter": 2,
+    "digital": false,
+    "font_size": 11,
+    "footnote": "Internal draft",
+    "title": "Scorecard",
+    "value": 7
+  },
+  "family": "gauge",
+  "id": "tv-42-0026",
+  "image": "images/tv-42-0026.png",
+  "index": 26,
+  "pixel_check": true,
+  "question": "What value does the gauge show?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0026.json",
+  "template": "gauge_read",
+  "tolerance": {
+    "atol": 2.0,
+    "rtol": 0.0
+  }
+}

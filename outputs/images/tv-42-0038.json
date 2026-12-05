@@ -1,0 +1,270 @@
+{
+  "aliases": [
+    "5",
+    "5.0"
+  ],
+  "answer": "5",
+  "answer_type": "number",
+  "difficulty": "hard",
+  "facts": {
+    "clutter": 2,
+    "font_size": 10,
+    "objects": [
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 420,
+        "y": 340
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 100,
+        "y": 380
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 28,
+        "shape": "triangle",
+        "w": 28,
+        "x": 60,
+        "y": 140
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 28,
+        "shape": "circle",
+        "w": 28,
+        "x": 460,
+        "y": 220
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 28,
+        "shape": "triangle",
+        "w": 28,
+        "x": 340,
+        "y": 220
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 28,
+        "shape": "triangle",
+        "w": 28,
+        "x": 420,
+        "y": 420
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 20,
+        "y": 380
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 28,
+        "shape": "circle",
+        "w": 28,
+        "x": 260,
+        "y": 340
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 300,
+        "y": 380
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 28,
+        "shape": "triangle",
+        "w": 28,
+        "x": 20,
+        "y": 100
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 20,
+        "y": 340
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 300,
+        "y": 60
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 180,
+        "y": 420
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 28,
+        "shape": "triangle",
+        "w": 28,
+        "x": 100,
+        "y": 100
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 140,
+        "y": 340
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 28,
+        "shape": "square",
+        "w": 28,
+        "x": 100,
+        "y": 420
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 28,
+        "shape": "triangle",
+        "w": 28,
+        "x": 420,
+        "y": 100
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 28,
+        "shape": "circle",
+        "w": 28,
+        "x": 540,
+        "y": 420
+      }
+    ],
+    "query_color": [
+      140,
+      60,
+      180
+    ],
+    "query_color_name": "purple",
+    "query_shape": "square",
+    "title": "Regional output"
+  },
+  "family": "count",
+  "id": "tv-42-0038",
+  "image": "images/tv-42-0038.png",
+  "index": 38,
+  "pixel_check": true,
+  "question": "How many purple squares are in the image?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0038.json",
+  "template": "count_objects",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

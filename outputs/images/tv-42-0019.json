@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "A",
+    "bar A",
+    "Bar A",
+    "category A",
+    "Category A"
+  ],
+  "answer": "A",
+  "answer_type": "category",
+  "difficulty": "medium",
+  "facts": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "clutter": 1,
+    "colors": [
+      [
+        148,
+        103,
+        189
+      ],
+      [
+        140,
+        86,
+        75
+      ],
+      [
+        227,
+        119,
+        194
+      ],
+      [
+        127,
+        127,
+        127
+      ],
+      [
+        188,
+        189,
+        34
+      ],
+      [
+        23,
+        190,
+        207
+      ]
+    ],
+    "font_size": 12,
+    "footnote": "Internal draft",
+    "query_category": "A",
+    "rotation": 18,
+    "title": "Inventory",
+    "values": [
+      45,
+      78,
+      92,
+      85,
+      64,
+      56
+    ],
+    "y_max": 100
+  },
+  "family": "bar",
+  "id": "tv-42-0019",
+  "image": "images/tv-42-0019.png",
+  "index": 19,
+  "pixel_check": true,
+  "question": "Which bar is the shortest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0019.json",
+  "template": "bar_shortest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "aliases": [
+    "East",
+    "slice East",
+    "Slice East",
+    "category East",
+    "Category East"
+  ],
+  "answer": "East",
+  "answer_type": "category",
+  "difficulty": "medium",
+  "facts": {
+    "categories": [
+      "North",
+      "South",
+      "East",
+      "West",
+      "Central"
+    ],
+    "clutter": 1,
+    "colors": [
+      [
+        255,
+        127,
+        14
+      ],
+      [
+        44,
+        160,
+        44
+      ],
+      [
+        214,
+        39,
+        40
+      ],
+      [
+        148,
+        103,
+        189
+      ],
+      [
+        140,
+        86,
+        75
+      ]
+    ],
+    "font_size": 12,
+    "footnote": "Internal draft",
+    "rotation": 18,
+    "startangle": 12,
+    "title": "Scorecard",
+    "values": [
+      12,
+      33,
+      40,
+      19,
+      26
+    ]
+  },
+  "family": "pie",
+  "id": "tv-42-0015",
+  "image": "images/tv-42-0015.png",
+  "index": 15,
+  "pixel_check": true,
+  "question": "Which slice is the largest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0015.json",
+  "template": "pie_largest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

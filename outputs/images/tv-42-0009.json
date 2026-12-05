@@ -1,0 +1,192 @@
+{
+  "aliases": [
+    "3",
+    "3.0"
+  ],
+  "answer": "3",
+  "answer_type": "number",
+  "difficulty": "medium",
+  "facts": {
+    "clutter": 1,
+    "font_size": 12,
+    "objects": [
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 452,
+        "y": 356
+      },
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 308,
+        "y": 308
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 500,
+        "y": 308
+      },
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 116,
+        "y": 212
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 308,
+        "y": 68
+      },
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 500,
+        "y": 68
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 20,
+        "y": 20
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 212,
+        "y": 212
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 404,
+        "y": 116
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 36,
+        "shape": "triangle",
+        "w": 36,
+        "x": 116,
+        "y": 404
+      },
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 308,
+        "y": 164
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 116,
+        "y": 164
+      }
+    ],
+    "query_color": [
+      140,
+      60,
+      180
+    ],
+    "query_color_name": "purple",
+    "query_shape": "square",
+    "title": "Site totals"
+  },
+  "family": "count",
+  "id": "tv-42-0009",
+  "image": "images/tv-42-0009.png",
+  "index": 9,
+  "pixel_check": true,
+  "question": "How many purple squares are in the image?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0009.json",
+  "template": "count_objects",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "82",
+    "82.0"
+  ],
+  "answer": "82",
+  "answer_type": "number",
+  "difficulty": "hard",
+  "facts": {
+    "clutter": 2,
+    "columns": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter",
+      "Annual"
+    ],
+    "font_size": 12,
+    "footnote": "Internal draft",
+    "query_col": "Annual",
+    "query_row": "North",
+    "rotation": 28,
+    "rows": [
+      "North",
+      "South",
+      "East",
+      "West",
+      "Central"
+    ],
+    "title": "Batch yield",
+    "values": [
+      [
+        38,
+        31,
+        67,
+        79,
+        82
+      ],
+      [
+        63,
+        36,
+        23,
+        67,
+        54
+      ],
+      [
+        12,
+        95,
+        12,
+        66,
+        30
+      ],
+      [
+        47,
+        57,
+        91,
+        69,
+        47
+      ],
+      [
+        31,
+        56,
+        25,
+        44,
+        26
+      ]
+    ]
+  },
+  "family": "table",
+  "id": "tv-42-0017",
+  "image": "images/tv-42-0017.png",
+  "index": 17,
+  "pixel_check": false,
+  "question": "What is the value in row North, column Annual?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0017.json",
+  "template": "table_cell",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

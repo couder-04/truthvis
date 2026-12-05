@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "13",
+    "13.0"
+  ],
+  "answer": "13",
+  "answer_type": "number",
+  "difficulty": "medium",
+  "facts": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "clutter": 1,
+    "colors": [
+      [
+        140,
+        86,
+        75
+      ],
+      [
+        227,
+        119,
+        194
+      ],
+      [
+        127,
+        127,
+        127
+      ],
+      [
+        188,
+        189,
+        34
+      ],
+      [
+        23,
+        190,
+        207
+      ],
+      [
+        31,
+        119,
+        180
+      ]
+    ],
+    "font_size": 12,
+    "footnote": "Internal draft",
+    "query_category": "C",
+    "rotation": 18,
+    "title": "Scorecard",
+    "values": [
+      58,
+      90,
+      13,
+      75,
+      83,
+      68
+    ],
+    "y_max": 100
+  },
+  "family": "bar",
+  "id": "tv-42-0028",
+  "image": "images/tv-42-0028.png",
+  "index": 28,
+  "pixel_check": true,
+  "question": "What is the value of category C?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0028.json",
+  "template": "bar_value",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

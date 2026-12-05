@@ -1,0 +1,104 @@
+{
+  "aliases": [
+    "yes",
+    "Yes",
+    "true",
+    "True"
+  ],
+  "answer": "yes",
+  "answer_type": "boolean",
+  "difficulty": "medium",
+  "facts": {
+    "clutter": 1,
+    "font_size": 14,
+    "objects": [
+      {
+        "color": [
+          220,
+          130,
+          30
+        ],
+        "color_name": "orange",
+        "h": 58,
+        "id": "A",
+        "shape": "square",
+        "w": 58,
+        "x": 111,
+        "y": 124
+      },
+      {
+        "color": [
+          30,
+          150,
+          70
+        ],
+        "color_name": "green",
+        "h": 58,
+        "id": "B",
+        "shape": "triangle",
+        "w": 58,
+        "x": 417,
+        "y": 295
+      },
+      {
+        "color": [
+          20,
+          140,
+          150
+        ],
+        "color_name": "teal",
+        "h": 48,
+        "id": "D0",
+        "shape": "triangle",
+        "w": 48,
+        "x": 260,
+        "y": 20
+      },
+      {
+        "color": [
+          36,
+          92,
+          210
+        ],
+        "color_name": "blue",
+        "h": 48,
+        "id": "D1",
+        "shape": "circle",
+        "w": 48,
+        "x": 560,
+        "y": 200
+      },
+      {
+        "color": [
+          210,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 48,
+        "id": "D2",
+        "shape": "square",
+        "w": 48,
+        "x": 500,
+        "y": 20
+      }
+    ],
+    "query_a": "A",
+    "query_b": "B",
+    "relation": "left_of",
+    "title": "Scorecard"
+  },
+  "family": "spatial",
+  "id": "tv-42-0018",
+  "image": "images/tv-42-0018.png",
+  "index": 18,
+  "pixel_check": true,
+  "question": "Is the orange square to the left of the green triangle?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0018.json",
+  "template": "spatial_relation",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

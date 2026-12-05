@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "87",
+    "87.0"
+  ],
+  "answer": "87",
+  "answer_type": "number",
+  "difficulty": "hard",
+  "facts": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "clutter": 2,
+    "colors": [
+      [
+        150,
+        164,
+        86
+      ],
+      [
+        48,
+        86,
+        78
+      ],
+      [
+        196,
+        84,
+        92
+      ],
+      [
+        46,
+        78,
+        168
+      ],
+      [
+        52,
+        168,
+        176
+      ],
+      [
+        138,
+        72,
+        176
+      ]
+    ],
+    "font_size": 10,
+    "footnote": "Internal draft",
+    "query_category": "C",
+    "rotation": 28,
+    "title": "Inventory",
+    "values": [
+      60,
+      92,
+      87,
+      78,
+      82,
+      41
+    ],
+    "y_max": 100
+  },
+  "family": "bar",
+  "id": "tv-42-0022",
+  "image": "images/tv-42-0022.png",
+  "index": 22,
+  "pixel_check": true,
+  "question": "What is the value of category C?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0022.json",
+  "template": "bar_value",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

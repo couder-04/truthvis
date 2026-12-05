@@ -1,0 +1,74 @@
+{
+  "aliases": [
+    "Central",
+    "slice Central",
+    "Slice Central",
+    "category Central",
+    "Category Central"
+  ],
+  "answer": "Central",
+  "answer_type": "category",
+  "difficulty": "medium",
+  "facts": {
+    "categories": [
+      "North",
+      "South",
+      "East",
+      "West",
+      "Central"
+    ],
+    "clutter": 1,
+    "colors": [
+      [
+        140,
+        86,
+        75
+      ],
+      [
+        227,
+        119,
+        194
+      ],
+      [
+        127,
+        127,
+        127
+      ],
+      [
+        188,
+        189,
+        34
+      ],
+      [
+        23,
+        190,
+        207
+      ]
+    ],
+    "font_size": 12,
+    "footnote": "Internal draft",
+    "rotation": 18,
+    "startangle": 342,
+    "title": "Cycle index",
+    "values": [
+      18,
+      11,
+      33,
+      25,
+      40
+    ]
+  },
+  "family": "pie",
+  "id": "tv-42-0032",
+  "image": "images/tv-42-0032.png",
+  "index": 32,
+  "pixel_check": true,
+  "question": "Which slice is the largest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0032.json",
+  "template": "pie_largest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

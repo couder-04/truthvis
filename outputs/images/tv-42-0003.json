@@ -1,0 +1,132 @@
+{
+  "aliases": [
+    "no",
+    "No",
+    "false",
+    "False"
+  ],
+  "answer": "no",
+  "answer_type": "boolean",
+  "difficulty": "hard",
+  "facts": {
+    "clutter": 2,
+    "font_size": 12,
+    "objects": [
+      {
+        "color": [
+          30,
+          150,
+          70
+        ],
+        "color_name": "green",
+        "h": 58,
+        "id": "A",
+        "shape": "triangle",
+        "w": 58,
+        "x": 108,
+        "y": 355
+      },
+      {
+        "color": [
+          210,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 58,
+        "id": "B",
+        "shape": "square",
+        "w": 58,
+        "x": 222,
+        "y": 78
+      },
+      {
+        "color": [
+          36,
+          92,
+          210
+        ],
+        "color_name": "blue",
+        "h": 48,
+        "id": "D0",
+        "shape": "circle",
+        "w": 48,
+        "x": 20,
+        "y": 320
+      },
+      {
+        "color": [
+          130,
+          50,
+          180
+        ],
+        "color_name": "purple",
+        "h": 48,
+        "id": "D1",
+        "shape": "circle",
+        "w": 48,
+        "x": 80,
+        "y": 80
+      },
+      {
+        "color": [
+          220,
+          130,
+          30
+        ],
+        "color_name": "orange",
+        "h": 48,
+        "id": "D2",
+        "shape": "square",
+        "w": 48,
+        "x": 20,
+        "y": 140
+      },
+      {
+        "color": [
+          20,
+          140,
+          150
+        ],
+        "color_name": "teal",
+        "h": 48,
+        "id": "D3",
+        "shape": "triangle",
+        "w": 48,
+        "x": 380,
+        "y": 20
+      },
+      {
+        "color": [
+          36,
+          92,
+          210
+        ],
+        "color_name": "blue",
+        "h": 48,
+        "id": "D4",
+        "shape": "circle",
+        "w": 48,
+        "x": 260,
+        "y": 200
+      }
+    ],
+    "query_a": "A",
+    "query_b": "B",
+    "relation": "above",
+    "title": "Survey counts"
+  },
+  "family": "spatial",
+  "id": "tv-42-0003",
+  "image": "images/tv-42-0003.png",
+  "index": 3,
+  "pixel_check": true,
+  "question": "Is the green triangle above the red square?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0003.json",
+  "template": "spatial_relation",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

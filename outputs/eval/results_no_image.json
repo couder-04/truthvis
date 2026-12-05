@@ -1,0 +1,829 @@
+{
+  "accuracy": 0.18,
+  "backend": "mock",
+  "by_difficulty": {
+    "easy": {
+      "accuracy": 0.25,
+      "correct": 4,
+      "n": 16
+    },
+    "hard": {
+      "accuracy": 0.05555555555555555,
+      "correct": 1,
+      "n": 18
+    },
+    "medium": {
+      "accuracy": 0.25,
+      "correct": 4,
+      "n": 16
+    }
+  },
+  "by_template": {
+    "bar_shortest": {
+      "accuracy": 0.5,
+      "correct": 3,
+      "n": 6
+    },
+    "bar_tallest": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "n": 6
+    },
+    "bar_value": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "n": 5
+    },
+    "count_objects": {
+      "accuracy": 0.16666666666666666,
+      "correct": 1,
+      "n": 6
+    },
+    "gauge_read": {
+      "accuracy": 0.16666666666666666,
+      "correct": 1,
+      "n": 6
+    },
+    "line_max": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "n": 6
+    },
+    "pie_largest": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "n": 6
+    },
+    "spatial_relation": {
+      "accuracy": 0.8,
+      "correct": 4,
+      "n": 5
+    },
+    "table_cell": {
+      "accuracy": 0.0,
+      "correct": 0,
+      "n": 4
+    }
+  },
+  "correct": 9,
+  "items": [
+    {
+      "answer": "30",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "table",
+      "id": "tv-42-0000",
+      "image": "images/tv-42-0000.png",
+      "prediction": "50",
+      "question": "What is the value in row South, column Winter?",
+      "template": "table_cell"
+    },
+    {
+      "answer": "West",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "pie",
+      "id": "tv-42-0001",
+      "image": "images/tv-42-0001.png",
+      "prediction": "A",
+      "question": "Which slice is the largest?",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "70",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "line",
+      "id": "tv-42-0002",
+      "image": "images/tv-42-0002.png",
+      "prediction": "50",
+      "question": "What is the maximum value of series Alpha?",
+      "template": "line_max"
+    },
+    {
+      "answer": "no",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "spatial",
+      "id": "tv-42-0003",
+      "image": "images/tv-42-0003.png",
+      "prediction": "yes",
+      "question": "Is the green triangle above the red square?",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "13",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "gauge",
+      "id": "tv-42-0004",
+      "image": "images/tv-42-0004.png",
+      "prediction": "50",
+      "question": "What value does the gauge show?",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "70",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0005",
+      "image": "images/tv-42-0005.png",
+      "prediction": "50",
+      "question": "What is the value of category D?",
+      "template": "bar_value"
+    },
+    {
+      "answer": "E",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0006",
+      "image": "images/tv-42-0006.png",
+      "prediction": "A",
+      "question": "Which bar is the shortest?",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "70",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "line",
+      "id": "tv-42-0007",
+      "image": "images/tv-42-0007.png",
+      "prediction": "50",
+      "question": "What is the maximum value of series Alpha?",
+      "template": "line_max"
+    },
+    {
+      "answer": "18",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "table",
+      "id": "tv-42-0008",
+      "image": "images/tv-42-0008.png",
+      "prediction": "50",
+      "question": "What is the value in row East, column Spring?",
+      "template": "table_cell"
+    },
+    {
+      "answer": "3",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "count",
+      "id": "tv-42-0009",
+      "image": "images/tv-42-0009.png",
+      "prediction": "1",
+      "question": "How many purple squares are in the image?",
+      "template": "count_objects"
+    },
+    {
+      "answer": "55",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "line",
+      "id": "tv-42-0010",
+      "image": "images/tv-42-0010.png",
+      "prediction": "50",
+      "question": "What is the maximum value of series Alpha?",
+      "template": "line_max"
+    },
+    {
+      "answer": "60",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "gauge",
+      "id": "tv-42-0011",
+      "image": "images/tv-42-0011.png",
+      "prediction": "50",
+      "question": "What value does the gauge show?",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "C",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0012",
+      "image": "images/tv-42-0012.png",
+      "prediction": "A",
+      "question": "Which bar is the tallest?",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "West",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "pie",
+      "id": "tv-42-0013",
+      "image": "images/tv-42-0013.png",
+      "prediction": "A",
+      "question": "Which slice is the largest?",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "yes",
+      "correct": true,
+      "difficulty": "easy",
+      "error": null,
+      "family": "spatial",
+      "id": "tv-42-0014",
+      "image": "images/tv-42-0014.png",
+      "prediction": "yes",
+      "question": "Is the blue circle to the left of the purple circle?",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "East",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "pie",
+      "id": "tv-42-0015",
+      "image": "images/tv-42-0015.png",
+      "prediction": "A",
+      "question": "Which slice is the largest?",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "C",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0016",
+      "image": "images/tv-42-0016.png",
+      "prediction": "A",
+      "question": "Which bar is the tallest?",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "82",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "table",
+      "id": "tv-42-0017",
+      "image": "images/tv-42-0017.png",
+      "prediction": "50",
+      "question": "What is the value in row North, column Annual?",
+      "template": "table_cell"
+    },
+    {
+      "answer": "yes",
+      "correct": true,
+      "difficulty": "medium",
+      "error": null,
+      "family": "spatial",
+      "id": "tv-42-0018",
+      "image": "images/tv-42-0018.png",
+      "prediction": "yes",
+      "question": "Is the orange square to the left of the green triangle?",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "A",
+      "correct": true,
+      "difficulty": "medium",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0019",
+      "image": "images/tv-42-0019.png",
+      "prediction": "A",
+      "question": "Which bar is the shortest?",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "2",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "count",
+      "id": "tv-42-0020",
+      "image": "images/tv-42-0020.png",
+      "prediction": "1",
+      "question": "How many orange circles are in the image?",
+      "template": "count_objects"
+    },
+    {
+      "answer": "76",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0021",
+      "image": "images/tv-42-0021.png",
+      "prediction": "50",
+      "question": "What is the value of category B?",
+      "template": "bar_value"
+    },
+    {
+      "answer": "87",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0022",
+      "image": "images/tv-42-0022.png",
+      "prediction": "50",
+      "question": "What is the value of category C?",
+      "template": "bar_value"
+    },
+    {
+      "answer": "2",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "count",
+      "id": "tv-42-0023",
+      "image": "images/tv-42-0023.png",
+      "prediction": "1",
+      "question": "How many blue squares are in the image?",
+      "template": "count_objects"
+    },
+    {
+      "answer": "B",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0024",
+      "image": "images/tv-42-0024.png",
+      "prediction": "A",
+      "question": "Which bar is the tallest?",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "A",
+      "correct": true,
+      "difficulty": "easy",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0025",
+      "image": "images/tv-42-0025.png",
+      "prediction": "A",
+      "question": "Which bar is the shortest?",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "7",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "gauge",
+      "id": "tv-42-0026",
+      "image": "images/tv-42-0026.png",
+      "prediction": "50",
+      "question": "What value does the gauge show?",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "57",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "line",
+      "id": "tv-42-0027",
+      "image": "images/tv-42-0027.png",
+      "prediction": "50",
+      "question": "What is the maximum value of series Alpha?",
+      "template": "line_max"
+    },
+    {
+      "answer": "13",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0028",
+      "image": "images/tv-42-0028.png",
+      "prediction": "50",
+      "question": "What is the value of category C?",
+      "template": "bar_value"
+    },
+    {
+      "answer": "D",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0029",
+      "image": "images/tv-42-0029.png",
+      "prediction": "A",
+      "question": "Which bar is the tallest?",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "59",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "line",
+      "id": "tv-42-0030",
+      "image": "images/tv-42-0030.png",
+      "prediction": "50",
+      "question": "What is the maximum value of series Alpha?",
+      "template": "line_max"
+    },
+    {
+      "answer": "A",
+      "correct": true,
+      "difficulty": "medium",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0031",
+      "image": "images/tv-42-0031.png",
+      "prediction": "A",
+      "question": "Which bar is the shortest?",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "Central",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "pie",
+      "id": "tv-42-0032",
+      "image": "images/tv-42-0032.png",
+      "prediction": "A",
+      "question": "Which slice is the largest?",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "D",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0033",
+      "image": "images/tv-42-0033.png",
+      "prediction": "A",
+      "question": "Which bar is the tallest?",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "B",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0034",
+      "image": "images/tv-42-0034.png",
+      "prediction": "A",
+      "question": "Which bar is the tallest?",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "34",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "gauge",
+      "id": "tv-42-0035",
+      "image": "images/tv-42-0035.png",
+      "prediction": "50",
+      "question": "What value does the gauge show?",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "2",
+      "correct": false,
+      "difficulty": "medium",
+      "error": null,
+      "family": "count",
+      "id": "tv-42-0036",
+      "image": "images/tv-42-0036.png",
+      "prediction": "1",
+      "question": "How many orange circles are in the image?",
+      "template": "count_objects"
+    },
+    {
+      "answer": "21",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "gauge",
+      "id": "tv-42-0037",
+      "image": "images/tv-42-0037.png",
+      "prediction": "50",
+      "question": "What value does the gauge show?",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "5",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "count",
+      "id": "tv-42-0038",
+      "image": "images/tv-42-0038.png",
+      "prediction": "1",
+      "question": "How many purple squares are in the image?",
+      "template": "count_objects"
+    },
+    {
+      "answer": "yes",
+      "correct": true,
+      "difficulty": "easy",
+      "error": null,
+      "family": "spatial",
+      "id": "tv-42-0039",
+      "image": "images/tv-42-0039.png",
+      "prediction": "yes",
+      "question": "Is the orange square above the teal triangle?",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "30",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "table",
+      "id": "tv-42-0040",
+      "image": "images/tv-42-0040.png",
+      "prediction": "50",
+      "question": "What is the value in row West, column Summer?",
+      "template": "table_cell"
+    },
+    {
+      "answer": "North",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "pie",
+      "id": "tv-42-0041",
+      "image": "images/tv-42-0041.png",
+      "prediction": "A",
+      "question": "Which slice is the largest?",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "yes",
+      "correct": true,
+      "difficulty": "hard",
+      "error": null,
+      "family": "spatial",
+      "id": "tv-42-0042",
+      "image": "images/tv-42-0042.png",
+      "prediction": "yes",
+      "question": "Is the teal triangle to the left of the blue circle?",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "1",
+      "correct": true,
+      "difficulty": "easy",
+      "error": null,
+      "family": "count",
+      "id": "tv-42-0043",
+      "image": "images/tv-42-0043.png",
+      "prediction": "1",
+      "question": "How many green triangles are in the image?",
+      "template": "count_objects"
+    },
+    {
+      "answer": "E",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0044",
+      "image": "images/tv-42-0044.png",
+      "prediction": "A",
+      "question": "Which bar is the shortest?",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "51",
+      "correct": true,
+      "difficulty": "medium",
+      "error": null,
+      "family": "gauge",
+      "id": "tv-42-0045",
+      "image": "images/tv-42-0045.png",
+      "prediction": "50",
+      "question": "What value does the gauge show?",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "D",
+      "correct": false,
+      "difficulty": "easy",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0046",
+      "image": "images/tv-42-0046.png",
+      "prediction": "A",
+      "question": "Which bar is the shortest?",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "53",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "line",
+      "id": "tv-42-0047",
+      "image": "images/tv-42-0047.png",
+      "prediction": "50",
+      "question": "What is the maximum value of series Alpha?",
+      "template": "line_max"
+    },
+    {
+      "answer": "South",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "pie",
+      "id": "tv-42-0048",
+      "image": "images/tv-42-0048.png",
+      "prediction": "A",
+      "question": "Which slice is the largest?",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "47",
+      "correct": false,
+      "difficulty": "hard",
+      "error": null,
+      "family": "bar",
+      "id": "tv-42-0049",
+      "image": "images/tv-42-0049.png",
+      "prediction": "50",
+      "question": "What is the value of category B?",
+      "template": "bar_value"
+    }
+  ],
+  "matrix": {
+    "bar_shortest": {
+      "easy": {
+        "accuracy": 0.5,
+        "correct": 1,
+        "n": 2
+      },
+      "hard": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 1.0,
+        "correct": 2,
+        "n": 2
+      }
+    },
+    "bar_tallest": {
+      "easy": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "hard": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      }
+    },
+    "bar_value": {
+      "easy": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 1
+      },
+      "hard": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      }
+    },
+    "count_objects": {
+      "easy": {
+        "accuracy": 0.5,
+        "correct": 1,
+        "n": 2
+      },
+      "hard": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      }
+    },
+    "gauge_read": {
+      "easy": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "hard": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 0.5,
+        "correct": 1,
+        "n": 2
+      }
+    },
+    "line_max": {
+      "easy": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "hard": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      }
+    },
+    "pie_largest": {
+      "easy": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "hard": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      }
+    },
+    "spatial_relation": {
+      "easy": {
+        "accuracy": 1.0,
+        "correct": 2,
+        "n": 2
+      },
+      "hard": {
+        "accuracy": 0.5,
+        "correct": 1,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 1.0,
+        "correct": 1,
+        "n": 1
+      }
+    },
+    "table_cell": {
+      "easy": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 1
+      },
+      "hard": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 2
+      },
+      "medium": {
+        "accuracy": 0.0,
+        "correct": 0,
+        "n": 1
+      }
+    }
+  },
+  "model": "mock-pixel-1",
+  "n": 50,
+  "with_image": false
+}

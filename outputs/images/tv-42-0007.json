@@ -1,0 +1,85 @@
+{
+  "aliases": [
+    "70",
+    "70.0"
+  ],
+  "answer": "70",
+  "answer_type": "number",
+  "difficulty": "medium",
+  "facts": {
+    "clutter": 1,
+    "font_size": 12,
+    "footnote": "Internal draft",
+    "query_series": "Alpha",
+    "rotation": 18,
+    "series": [
+      {
+        "color": [
+          44,
+          160,
+          44
+        ],
+        "name": "Alpha",
+        "xs": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "ys": [
+          46,
+          55,
+          40,
+          70,
+          28,
+          35,
+          34
+        ]
+      },
+      {
+        "color": [
+          214,
+          39,
+          40
+        ],
+        "name": "Beta",
+        "xs": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "ys": [
+          12,
+          16,
+          58,
+          10,
+          47,
+          34,
+          78
+        ]
+      }
+    ],
+    "title": "Inventory",
+    "y_max": 100
+  },
+  "family": "line",
+  "id": "tv-42-0007",
+  "image": "images/tv-42-0007.png",
+  "index": 7,
+  "pixel_check": false,
+  "question": "What is the maximum value of series Alpha?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0007.json",
+  "template": "line_max",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

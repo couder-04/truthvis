@@ -1,0 +1,127 @@
+{
+  "aliases": [
+    "2",
+    "2.0"
+  ],
+  "answer": "2",
+  "answer_type": "number",
+  "difficulty": "easy",
+  "facts": {
+    "clutter": 0,
+    "font_size": 14,
+    "objects": [
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 46,
+        "shape": "circle",
+        "w": 46,
+        "x": 252,
+        "y": 78
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 46,
+        "shape": "square",
+        "w": 46,
+        "x": 78,
+        "y": 252
+      },
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 46,
+        "shape": "circle",
+        "w": 46,
+        "x": 20,
+        "y": 252
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 46,
+        "shape": "square",
+        "w": 46,
+        "x": 368,
+        "y": 252
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 46,
+        "shape": "square",
+        "w": 46,
+        "x": 542,
+        "y": 136
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 46,
+        "shape": "triangle",
+        "w": 46,
+        "x": 484,
+        "y": 368
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 46,
+        "shape": "triangle",
+        "w": 46,
+        "x": 20,
+        "y": 368
+      }
+    ],
+    "query_color": [
+      230,
+      140,
+      30
+    ],
+    "query_color_name": "orange",
+    "query_shape": "circle",
+    "title": "Regional output"
+  },
+  "family": "count",
+  "id": "tv-42-0020",
+  "image": "images/tv-42-0020.png",
+  "index": 20,
+  "pixel_check": true,
+  "question": "How many orange circles are in the image?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0020.json",
+  "template": "count_objects",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

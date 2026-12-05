@@ -1,0 +1,21 @@
+{
+  "difficulties": [
+    "easy",
+    "medium",
+    "hard"
+  ],
+  "generator_version": "0.1.0",
+  "n": 50,
+  "seed": 42,
+  "templates": [
+    "bar_tallest",
+    "bar_shortest",
+    "bar_value",
+    "line_max",
+    "pie_largest",
+    "table_cell",
+    "gauge_read",
+    "count_objects",
+    "spatial_relation"
+  ]
+}

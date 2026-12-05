@@ -1,0 +1,192 @@
+{
+  "aliases": [
+    "2",
+    "2.0"
+  ],
+  "answer": "2",
+  "answer_type": "number",
+  "difficulty": "medium",
+  "facts": {
+    "clutter": 1,
+    "font_size": 12,
+    "objects": [
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 164,
+        "y": 212
+      },
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 404,
+        "y": 404
+      },
+      {
+        "color": [
+          36,
+          160,
+          70
+        ],
+        "color_name": "green",
+        "h": 36,
+        "shape": "triangle",
+        "w": 36,
+        "x": 500,
+        "y": 68
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 356,
+        "y": 164
+      },
+      {
+        "color": [
+          230,
+          140,
+          30
+        ],
+        "color_name": "orange",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 356,
+        "y": 356
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 308,
+        "y": 212
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 164,
+        "y": 260
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 404,
+        "y": 212
+      },
+      {
+        "color": [
+          220,
+          40,
+          40
+        ],
+        "color_name": "red",
+        "h": 36,
+        "shape": "circle",
+        "w": 36,
+        "x": 20,
+        "y": 356
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 164,
+        "y": 356
+      },
+      {
+        "color": [
+          40,
+          90,
+          210
+        ],
+        "color_name": "blue",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 356,
+        "y": 20
+      },
+      {
+        "color": [
+          140,
+          60,
+          180
+        ],
+        "color_name": "purple",
+        "h": 36,
+        "shape": "square",
+        "w": 36,
+        "x": 116,
+        "y": 356
+      }
+    ],
+    "query_color": [
+      230,
+      140,
+      30
+    ],
+    "query_color_name": "orange",
+    "query_shape": "circle",
+    "title": "Batch yield"
+  },
+  "family": "count",
+  "id": "tv-42-0036",
+  "image": "images/tv-42-0036.png",
+  "index": 36,
+  "pixel_check": true,
+  "question": "How many orange circles are in the image?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0036.json",
+  "template": "count_objects",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

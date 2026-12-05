@@ -1,0 +1,409 @@
+{
+  "algorithm": "sha256",
+  "files": [
+    {
+      "answer": "30",
+      "id": "tv-42-0000",
+      "image": "images/tv-42-0000.png",
+      "question": "What is the value in row South, column Winter?",
+      "sha256": "2fe8cb64c032473bec54a94244be2633c1ebe1076d18b4e03edf365912ca09ad",
+      "template": "table_cell"
+    },
+    {
+      "answer": "West",
+      "id": "tv-42-0001",
+      "image": "images/tv-42-0001.png",
+      "question": "Which slice is the largest?",
+      "sha256": "3e24a18962338d6fd5c274a46ea1b2f124e1ccab0f28db56ff3441c0d6e71385",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "70",
+      "id": "tv-42-0002",
+      "image": "images/tv-42-0002.png",
+      "question": "What is the maximum value of series Alpha?",
+      "sha256": "5642da04bfadb3bf7a49baa071eeb1c5110ed092aef10852897d8987b9482b00",
+      "template": "line_max"
+    },
+    {
+      "answer": "no",
+      "id": "tv-42-0003",
+      "image": "images/tv-42-0003.png",
+      "question": "Is the green triangle above the red square?",
+      "sha256": "0f8c289e4e7c6c0e0ec81670caf98467ba83707b46f70ec443a3ce49b23bf615",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "13",
+      "id": "tv-42-0004",
+      "image": "images/tv-42-0004.png",
+      "question": "What value does the gauge show?",
+      "sha256": "bcb201d8d9fec9368e31870752ee016fa6288aa2b286d9e81e3b00a44d4a3fe0",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "70",
+      "id": "tv-42-0005",
+      "image": "images/tv-42-0005.png",
+      "question": "What is the value of category D?",
+      "sha256": "e5a0d28f463758a529407b5cfd88b9d3bd0790dfda26e2a9f9f06f492a18b2fd",
+      "template": "bar_value"
+    },
+    {
+      "answer": "E",
+      "id": "tv-42-0006",
+      "image": "images/tv-42-0006.png",
+      "question": "Which bar is the shortest?",
+      "sha256": "8a6bd7dab29f8cd19fedb0c9fa7aa19e3d6bd4cf03cdb48e331eb09a167f6026",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "70",
+      "id": "tv-42-0007",
+      "image": "images/tv-42-0007.png",
+      "question": "What is the maximum value of series Alpha?",
+      "sha256": "79ba5990ff7ca7ff0290a747ac6b24965f02ed289b83c805048addfb56a0f286",
+      "template": "line_max"
+    },
+    {
+      "answer": "18",
+      "id": "tv-42-0008",
+      "image": "images/tv-42-0008.png",
+      "question": "What is the value in row East, column Spring?",
+      "sha256": "927ec09138e413906f513fbf9f227090c7b408894cb82e363cc1f2d2cd7cd81f",
+      "template": "table_cell"
+    },
+    {
+      "answer": "3",
+      "id": "tv-42-0009",
+      "image": "images/tv-42-0009.png",
+      "question": "How many purple squares are in the image?",
+      "sha256": "5a8ef7c4c7aec13e8fc71e83fd10ac759ce50742e9efc16cb09f9320617e5e7c",
+      "template": "count_objects"
+    },
+    {
+      "answer": "55",
+      "id": "tv-42-0010",
+      "image": "images/tv-42-0010.png",
+      "question": "What is the maximum value of series Alpha?",
+      "sha256": "592b4579aad5713d69dfa9f88be727aee319a234ad4a05b76c3cd86cf249d6d9",
+      "template": "line_max"
+    },
+    {
+      "answer": "60",
+      "id": "tv-42-0011",
+      "image": "images/tv-42-0011.png",
+      "question": "What value does the gauge show?",
+      "sha256": "7cb4322f55be93fa9eb5653ff11c1bd773dd2deeb73c156f54bc4e013a33b307",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "C",
+      "id": "tv-42-0012",
+      "image": "images/tv-42-0012.png",
+      "question": "Which bar is the tallest?",
+      "sha256": "66f32dfe8bc12dc510776c77c1989a094ddd5f6fba262a9894d55eb502d7ed9f",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "West",
+      "id": "tv-42-0013",
+      "image": "images/tv-42-0013.png",
+      "question": "Which slice is the largest?",
+      "sha256": "23144e17b2ba57433df0b035443258ec8131a108067bd3f783b34d3ce7a40ffb",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "yes",
+      "id": "tv-42-0014",
+      "image": "images/tv-42-0014.png",
+      "question": "Is the blue circle to the left of the purple circle?",
+      "sha256": "cd7629f80076dbd36fcbb0f8edd7529f0ab56e1a8f294b997dba7af21984ea83",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "East",
+      "id": "tv-42-0015",
+      "image": "images/tv-42-0015.png",
+      "question": "Which slice is the largest?",
+      "sha256": "6d14d7f4bf9f52d0f5373c72af01b938aeede706fd9b6d9b33ef657a78d7cff4",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "C",
+      "id": "tv-42-0016",
+      "image": "images/tv-42-0016.png",
+      "question": "Which bar is the tallest?",
+      "sha256": "8fd6882253a081174f0d7e605b7d1de9396f5d2f71d2c56adcd09156e7f9645e",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "82",
+      "id": "tv-42-0017",
+      "image": "images/tv-42-0017.png",
+      "question": "What is the value in row North, column Annual?",
+      "sha256": "d119b10e2416636252e048e5957e3bf9481e13ec438eec11f9a6eb4cb96d4655",
+      "template": "table_cell"
+    },
+    {
+      "answer": "yes",
+      "id": "tv-42-0018",
+      "image": "images/tv-42-0018.png",
+      "question": "Is the orange square to the left of the green triangle?",
+      "sha256": "98b471af05b9b827743cf1c6c91a81e2a384fe9f021030345fb72ff2b22416cc",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "A",
+      "id": "tv-42-0019",
+      "image": "images/tv-42-0019.png",
+      "question": "Which bar is the shortest?",
+      "sha256": "ab94b0e654ef0cc2efbe1a9b4171be0637d9a4d84642975a86c7eb8072068a88",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "2",
+      "id": "tv-42-0020",
+      "image": "images/tv-42-0020.png",
+      "question": "How many orange circles are in the image?",
+      "sha256": "cd2c93f4ca2ffaffb9c6686a7ee83e3a7acdb5c6614ee59b7baa0931b2bafcc1",
+      "template": "count_objects"
+    },
+    {
+      "answer": "76",
+      "id": "tv-42-0021",
+      "image": "images/tv-42-0021.png",
+      "question": "What is the value of category B?",
+      "sha256": "2af2a43e841a8fbce8ec6fa55f63419c9fcab8785519c868617bddcb7fa3dc08",
+      "template": "bar_value"
+    },
+    {
+      "answer": "87",
+      "id": "tv-42-0022",
+      "image": "images/tv-42-0022.png",
+      "question": "What is the value of category C?",
+      "sha256": "eccb78c486825b0ad4b0e06c0f38ccdca5dd32f047ef380577b37dc73bc547f1",
+      "template": "bar_value"
+    },
+    {
+      "answer": "2",
+      "id": "tv-42-0023",
+      "image": "images/tv-42-0023.png",
+      "question": "How many blue squares are in the image?",
+      "sha256": "1980d9a039a1c253dd30883c9f120f6fc988610cd2e93349a25a1c7588dd93be",
+      "template": "count_objects"
+    },
+    {
+      "answer": "B",
+      "id": "tv-42-0024",
+      "image": "images/tv-42-0024.png",
+      "question": "Which bar is the tallest?",
+      "sha256": "757da34cd01b1e4302a763a475ebbf0a19f6a4d1743080b5f307d14582c6779a",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "A",
+      "id": "tv-42-0025",
+      "image": "images/tv-42-0025.png",
+      "question": "Which bar is the shortest?",
+      "sha256": "b65b9cbf62b14b2e0348a9f8bcbdf37cb012adc44842cd55a32d25b7ff911a8f",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "7",
+      "id": "tv-42-0026",
+      "image": "images/tv-42-0026.png",
+      "question": "What value does the gauge show?",
+      "sha256": "93341ecb7da5e69e89e8a55673ac66b9428962e295b5b88764ab64a9372f07a0",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "57",
+      "id": "tv-42-0027",
+      "image": "images/tv-42-0027.png",
+      "question": "What is the maximum value of series Alpha?",
+      "sha256": "0903b78487b76e6fc6fef8d1cf466f8223bfa7ba8a9108539b07ca15d100ede4",
+      "template": "line_max"
+    },
+    {
+      "answer": "13",
+      "id": "tv-42-0028",
+      "image": "images/tv-42-0028.png",
+      "question": "What is the value of category C?",
+      "sha256": "0cb8042c4ad885bad554bc61d686463ed05ada7c07fa4b59f8d577d56fdb28e3",
+      "template": "bar_value"
+    },
+    {
+      "answer": "D",
+      "id": "tv-42-0029",
+      "image": "images/tv-42-0029.png",
+      "question": "Which bar is the tallest?",
+      "sha256": "47c2dbebaf81bf7a0d5866dfe1460d9ab7a31d2d32ff30aefe37345ab28b22bd",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "59",
+      "id": "tv-42-0030",
+      "image": "images/tv-42-0030.png",
+      "question": "What is the maximum value of series Alpha?",
+      "sha256": "85565d7091be3d51857e4fface5f22f53f0c4c589835d71273a082cbb1598f63",
+      "template": "line_max"
+    },
+    {
+      "answer": "A",
+      "id": "tv-42-0031",
+      "image": "images/tv-42-0031.png",
+      "question": "Which bar is the shortest?",
+      "sha256": "e3feac94220601780f5e5453dab72f3ff2e2bc89b2c83a13efda0427acfffa11",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "Central",
+      "id": "tv-42-0032",
+      "image": "images/tv-42-0032.png",
+      "question": "Which slice is the largest?",
+      "sha256": "865cf7139694b376aa08a4ec1a1a85f54efa1148497c8cf0c58aa100cfe57708",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "D",
+      "id": "tv-42-0033",
+      "image": "images/tv-42-0033.png",
+      "question": "Which bar is the tallest?",
+      "sha256": "de53dbfa2ada008a96d9842ac5b4484cffacda543092aa7c99bd6db5de2335dc",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "B",
+      "id": "tv-42-0034",
+      "image": "images/tv-42-0034.png",
+      "question": "Which bar is the tallest?",
+      "sha256": "38ac97f0b71df2147c21489b96020f69febc7fd4fd1fc884cb29e960e9a69919",
+      "template": "bar_tallest"
+    },
+    {
+      "answer": "34",
+      "id": "tv-42-0035",
+      "image": "images/tv-42-0035.png",
+      "question": "What value does the gauge show?",
+      "sha256": "65037d8373429bc9f26369d8579636265308dbb13c6dc5d7f0274a4039be940f",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "2",
+      "id": "tv-42-0036",
+      "image": "images/tv-42-0036.png",
+      "question": "How many orange circles are in the image?",
+      "sha256": "c941bdd3322c86d800e4330e41275fbd784a169487186032091e221bda004bbe",
+      "template": "count_objects"
+    },
+    {
+      "answer": "21",
+      "id": "tv-42-0037",
+      "image": "images/tv-42-0037.png",
+      "question": "What value does the gauge show?",
+      "sha256": "ce309498ee6adefd20190827c976f71c72b16a99e4ecb5a2922ddad64fb5d41a",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "5",
+      "id": "tv-42-0038",
+      "image": "images/tv-42-0038.png",
+      "question": "How many purple squares are in the image?",
+      "sha256": "0d8b1a6f719f72ed97f26303e27c50be2ed5682916f5986190bb7d284c5fafe0",
+      "template": "count_objects"
+    },
+    {
+      "answer": "yes",
+      "id": "tv-42-0039",
+      "image": "images/tv-42-0039.png",
+      "question": "Is the orange square above the teal triangle?",
+      "sha256": "a6a4837ebc2b13020d0994e7611db6a0e281479c04c29ed9531595c06c4cd484",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "30",
+      "id": "tv-42-0040",
+      "image": "images/tv-42-0040.png",
+      "question": "What is the value in row West, column Summer?",
+      "sha256": "2284cbb357a10ac5f39ae0883bf12db75ec861fdddeeb704e81fb7b70e022f1c",
+      "template": "table_cell"
+    },
+    {
+      "answer": "North",
+      "id": "tv-42-0041",
+      "image": "images/tv-42-0041.png",
+      "question": "Which slice is the largest?",
+      "sha256": "2459285e5a92f2d7a40bac1b4e330e613a6f688ffa042b769d6ab8a8a66d1208",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "yes",
+      "id": "tv-42-0042",
+      "image": "images/tv-42-0042.png",
+      "question": "Is the teal triangle to the left of the blue circle?",
+      "sha256": "247307f36d2161bc9a8edbe177e18e5ea9ab32ebad083b702e2a7dae6d43d40e",
+      "template": "spatial_relation"
+    },
+    {
+      "answer": "1",
+      "id": "tv-42-0043",
+      "image": "images/tv-42-0043.png",
+      "question": "How many green triangles are in the image?",
+      "sha256": "f9b8a548d7fea2c71c562ecbc6fa44138a64e621e3ee7dfcc9c70cb956084900",
+      "template": "count_objects"
+    },
+    {
+      "answer": "E",
+      "id": "tv-42-0044",
+      "image": "images/tv-42-0044.png",
+      "question": "Which bar is the shortest?",
+      "sha256": "447e19a528f8c58849ecfc60494ba62bda9207e0dffdbfde992b85d7760b634c",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "51",
+      "id": "tv-42-0045",
+      "image": "images/tv-42-0045.png",
+      "question": "What value does the gauge show?",
+      "sha256": "a2089d8a4c0383e13f3c5f9b65ba615e341cb68689f6e864c2b6d3c28ee9b88e",
+      "template": "gauge_read"
+    },
+    {
+      "answer": "D",
+      "id": "tv-42-0046",
+      "image": "images/tv-42-0046.png",
+      "question": "Which bar is the shortest?",
+      "sha256": "fbd03c84252d6bac69705533a315ddea1dfeb2374ae84426eb131c6ef586350e",
+      "template": "bar_shortest"
+    },
+    {
+      "answer": "53",
+      "id": "tv-42-0047",
+      "image": "images/tv-42-0047.png",
+      "question": "What is the maximum value of series Alpha?",
+      "sha256": "469071321e4427bcea8347c1d57f6c76ff0d5fe1ebf618afa000a849a1996621",
+      "template": "line_max"
+    },
+    {
+      "answer": "South",
+      "id": "tv-42-0048",
+      "image": "images/tv-42-0048.png",
+      "question": "Which slice is the largest?",
+      "sha256": "4a73ce72080013f01be955a0032b8de69e222ed4004d6d244662252897326b41",
+      "template": "pie_largest"
+    },
+    {
+      "answer": "47",
+      "id": "tv-42-0049",
+      "image": "images/tv-42-0049.png",
+      "question": "What is the value of category B?",
+      "sha256": "906bcf96e61caa6134de41ca273944b4a2ac4dc0149c3865896956942bacca3c",
+      "template": "bar_value"
+    }
+  ],
+  "match": true,
+  "n": 50,
+  "n_files": 50,
+  "seed": 42
+}

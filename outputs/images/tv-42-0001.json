@@ -1,0 +1,67 @@
+{
+  "aliases": [
+    "West",
+    "slice West",
+    "Slice West",
+    "category West",
+    "Category West"
+  ],
+  "answer": "West",
+  "answer_type": "category",
+  "difficulty": "easy",
+  "facts": {
+    "categories": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "clutter": 0,
+    "colors": [
+      [
+        255,
+        127,
+        14
+      ],
+      [
+        44,
+        160,
+        44
+      ],
+      [
+        214,
+        39,
+        40
+      ],
+      [
+        148,
+        103,
+        189
+      ]
+    ],
+    "font_size": 14,
+    "footnote": "",
+    "rotation": 0,
+    "startangle": 11,
+    "title": "Regional output",
+    "values": [
+      8,
+      20,
+      30,
+      40
+    ]
+  },
+  "family": "pie",
+  "id": "tv-42-0001",
+  "image": "images/tv-42-0001.png",
+  "index": 1,
+  "pixel_check": true,
+  "question": "Which slice is the largest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0001.json",
+  "template": "pie_largest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

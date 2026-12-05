@@ -1,0 +1,58 @@
+{
+  "aliases": [
+    "18",
+    "18.0"
+  ],
+  "answer": "18",
+  "answer_type": "number",
+  "difficulty": "easy",
+  "facts": {
+    "clutter": 0,
+    "columns": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "font_size": 16,
+    "footnote": "",
+    "query_col": "Spring",
+    "query_row": "East",
+    "rotation": 0,
+    "rows": [
+      "North",
+      "South",
+      "East"
+    ],
+    "title": "Survey counts",
+    "values": [
+      [
+        35,
+        75,
+        16
+      ],
+      [
+        57,
+        15,
+        73
+      ],
+      [
+        18,
+        35,
+        20
+      ]
+    ]
+  },
+  "family": "table",
+  "id": "tv-42-0008",
+  "image": "images/tv-42-0008.png",
+  "index": 8,
+  "pixel_check": false,
+  "question": "What is the value in row East, column Spring?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0008.json",
+  "template": "table_cell",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

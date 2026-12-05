@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "30",
+    "30.0"
+  ],
+  "answer": "30",
+  "answer_type": "number",
+  "difficulty": "hard",
+  "facts": {
+    "clutter": 2,
+    "columns": [
+      "Spring",
+      "Summer",
+      "Fall",
+      "Winter",
+      "Annual"
+    ],
+    "font_size": 12,
+    "footnote": "Internal draft",
+    "query_col": "Summer",
+    "query_row": "West",
+    "rotation": 28,
+    "rows": [
+      "North",
+      "South",
+      "East",
+      "West",
+      "Central"
+    ],
+    "title": "Cycle index",
+    "values": [
+      [
+        57,
+        40,
+        91,
+        83,
+        62
+      ],
+      [
+        50,
+        14,
+        44,
+        52,
+        75
+      ],
+      [
+        23,
+        48,
+        81,
+        13,
+        79
+      ],
+      [
+        82,
+        30,
+        66,
+        45,
+        35
+      ],
+      [
+        77,
+        79,
+        80,
+        80,
+        85
+      ]
+    ]
+  },
+  "family": "table",
+  "id": "tv-42-0040",
+  "image": "images/tv-42-0040.png",
+  "index": 40,
+  "pixel_check": false,
+  "question": "What is the value in row West, column Summer?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0040.json",
+  "template": "table_cell",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

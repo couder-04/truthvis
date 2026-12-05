@@ -1,0 +1,30 @@
+{
+  "aliases": [
+    "34",
+    "34.0"
+  ],
+  "answer": "34",
+  "answer_type": "number",
+  "difficulty": "hard",
+  "facts": {
+    "clutter": 2,
+    "digital": false,
+    "font_size": 11,
+    "footnote": "Internal draft",
+    "title": "Site totals",
+    "value": 34
+  },
+  "family": "gauge",
+  "id": "tv-42-0035",
+  "image": "images/tv-42-0035.png",
+  "index": 35,
+  "pixel_check": true,
+  "question": "What value does the gauge show?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0035.json",
+  "template": "gauge_read",
+  "tolerance": {
+    "atol": 2.0,
+    "rtol": 0.0
+  }
+}

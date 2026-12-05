@@ -1,0 +1,12 @@
+{
+  "gemini": {
+    "accuracy": null,
+    "reason": "Not run in this environment. Set GEMINI_API_KEY and run truthvis evaluate --backend gemini.",
+    "status": "not_run"
+  },
+  "openai": {
+    "accuracy": null,
+    "reason": "Not run in this environment. Set OPENAI_API_KEY and OPENAI_BASE_URL, then run truthvis evaluate --backend openai.",
+    "status": "not_run"
+  }
+}

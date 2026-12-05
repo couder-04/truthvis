@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "D",
+    "bar D",
+    "Bar D",
+    "category D",
+    "Category D"
+  ],
+  "answer": "D",
+  "answer_type": "category",
+  "difficulty": "easy",
+  "facts": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "clutter": 0,
+    "colors": [
+      [
+        227,
+        119,
+        194
+      ],
+      [
+        127,
+        127,
+        127
+      ],
+      [
+        188,
+        189,
+        34
+      ],
+      [
+        23,
+        190,
+        207
+      ]
+    ],
+    "font_size": 14,
+    "footnote": "",
+    "query_category": "C",
+    "rotation": 0,
+    "title": "Site totals",
+    "values": [
+      70,
+      87,
+      51,
+      27
+    ],
+    "y_max": 100
+  },
+  "family": "bar",
+  "id": "tv-42-0046",
+  "image": "images/tv-42-0046.png",
+  "index": 46,
+  "pixel_check": true,
+  "question": "Which bar is the shortest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0046.json",
+  "template": "bar_shortest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

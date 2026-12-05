@@ -1,0 +1,10 @@
+{
+  "graph_oracle_agree": 50,
+  "graph_oracle_agreement": 1.0,
+  "mismatches": [],
+  "n": 50,
+  "ok": true,
+  "pixel_oracle_agree": 40,
+  "pixel_oracle_agreement": 1.0,
+  "pixel_oracle_checked": 40
+}

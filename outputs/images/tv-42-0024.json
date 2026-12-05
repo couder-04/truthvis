@@ -1,0 +1,68 @@
+{
+  "aliases": [
+    "B",
+    "bar B",
+    "Bar B",
+    "category B",
+    "Category B"
+  ],
+  "answer": "B",
+  "answer_type": "category",
+  "difficulty": "easy",
+  "facts": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "clutter": 0,
+    "colors": [
+      [
+        140,
+        86,
+        75
+      ],
+      [
+        227,
+        119,
+        194
+      ],
+      [
+        127,
+        127,
+        127
+      ],
+      [
+        188,
+        189,
+        34
+      ]
+    ],
+    "font_size": 14,
+    "footnote": "",
+    "query_category": "D",
+    "rotation": 0,
+    "title": "Weekly volume",
+    "values": [
+      13,
+      69,
+      33,
+      51
+    ],
+    "y_max": 100
+  },
+  "family": "bar",
+  "id": "tv-42-0024",
+  "image": "images/tv-42-0024.png",
+  "index": 24,
+  "pixel_check": true,
+  "question": "Which bar is the tallest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0024.json",
+  "template": "bar_tallest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

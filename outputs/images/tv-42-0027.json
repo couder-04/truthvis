@@ -1,0 +1,55 @@
+{
+  "aliases": [
+    "57",
+    "57.0"
+  ],
+  "answer": "57",
+  "answer_type": "number",
+  "difficulty": "easy",
+  "facts": {
+    "clutter": 0,
+    "font_size": 14,
+    "footnote": "",
+    "query_series": "Alpha",
+    "rotation": 0,
+    "series": [
+      {
+        "color": [
+          188,
+          189,
+          34
+        ],
+        "name": "Alpha",
+        "xs": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "ys": [
+          55,
+          57,
+          32,
+          10,
+          52
+        ]
+      }
+    ],
+    "title": "Survey counts",
+    "y_max": 100
+  },
+  "family": "line",
+  "id": "tv-42-0027",
+  "image": "images/tv-42-0027.png",
+  "index": 27,
+  "pixel_check": false,
+  "question": "What is the maximum value of series Alpha?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0027.json",
+  "template": "line_max",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

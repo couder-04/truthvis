@@ -1,0 +1,89 @@
+{
+  "aliases": [
+    "53",
+    "53.0"
+  ],
+  "answer": "53",
+  "answer_type": "number",
+  "difficulty": "hard",
+  "facts": {
+    "clutter": 2,
+    "font_size": 10,
+    "footnote": "Internal draft",
+    "query_series": "Alpha",
+    "rotation": 28,
+    "series": [
+      {
+        "color": [
+          48,
+          86,
+          78
+        ],
+        "name": "Alpha",
+        "xs": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ys": [
+          38,
+          53,
+          40,
+          25,
+          44,
+          43,
+          18,
+          19
+        ]
+      },
+      {
+        "color": [
+          196,
+          84,
+          92
+        ],
+        "name": "Beta",
+        "xs": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ys": [
+          53,
+          47,
+          51,
+          43,
+          56,
+          53,
+          63,
+          20
+        ]
+      }
+    ],
+    "title": "Regional output",
+    "y_max": 100
+  },
+  "family": "line",
+  "id": "tv-42-0047",
+  "image": "images/tv-42-0047.png",
+  "index": 47,
+  "pixel_check": false,
+  "question": "What is the maximum value of series Alpha?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0047.json",
+  "template": "line_max",
+  "tolerance": {
+    "atol": 0.51,
+    "rtol": 0.0
+  }
+}

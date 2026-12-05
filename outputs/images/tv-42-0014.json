@@ -1,0 +1,76 @@
+{
+  "aliases": [
+    "yes",
+    "Yes",
+    "true",
+    "True"
+  ],
+  "answer": "yes",
+  "answer_type": "boolean",
+  "difficulty": "easy",
+  "facts": {
+    "clutter": 0,
+    "font_size": 16,
+    "objects": [
+      {
+        "color": [
+          36,
+          92,
+          210
+        ],
+        "color_name": "blue",
+        "h": 68,
+        "id": "A",
+        "shape": "circle",
+        "w": 68,
+        "x": 126,
+        "y": 80
+      },
+      {
+        "color": [
+          130,
+          50,
+          180
+        ],
+        "color_name": "purple",
+        "h": 68,
+        "id": "B",
+        "shape": "circle",
+        "w": 68,
+        "x": 429,
+        "y": 226
+      },
+      {
+        "color": [
+          30,
+          150,
+          70
+        ],
+        "color_name": "green",
+        "h": 48,
+        "id": "D0",
+        "shape": "triangle",
+        "w": 48,
+        "x": 200,
+        "y": 260
+      }
+    ],
+    "query_a": "A",
+    "query_b": "B",
+    "relation": "left_of",
+    "title": "Inventory"
+  },
+  "family": "spatial",
+  "id": "tv-42-0014",
+  "image": "images/tv-42-0014.png",
+  "index": 14,
+  "pixel_check": true,
+  "question": "Is the blue circle to the left of the purple circle?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0014.json",
+  "template": "spatial_relation",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

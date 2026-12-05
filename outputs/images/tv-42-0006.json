@@ -1,0 +1,82 @@
+{
+  "aliases": [
+    "E",
+    "bar E",
+    "Bar E",
+    "category E",
+    "Category E"
+  ],
+  "answer": "E",
+  "answer_type": "category",
+  "difficulty": "hard",
+  "facts": {
+    "categories": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "clutter": 2,
+    "colors": [
+      [
+        48,
+        86,
+        78
+      ],
+      [
+        196,
+        84,
+        92
+      ],
+      [
+        46,
+        78,
+        168
+      ],
+      [
+        52,
+        168,
+        176
+      ],
+      [
+        138,
+        72,
+        176
+      ],
+      [
+        150,
+        164,
+        86
+      ]
+    ],
+    "font_size": 10,
+    "footnote": "Internal draft",
+    "query_category": "C",
+    "rotation": 28,
+    "title": "Regional output",
+    "values": [
+      92,
+      73,
+      36,
+      82,
+      20,
+      26
+    ],
+    "y_max": 100
+  },
+  "family": "bar",
+  "id": "tv-42-0006",
+  "image": "images/tv-42-0006.png",
+  "index": 6,
+  "pixel_check": true,
+  "question": "Which bar is the shortest?",
+  "seed": 42,
+  "sidecar": "images/tv-42-0006.json",
+  "template": "bar_shortest",
+  "tolerance": {
+    "atol": 0.0,
+    "rtol": 0.0
+  }
+}

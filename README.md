@@ -50,7 +50,7 @@ Gemini:
 
 ```bash
 export GEMINI_API_KEY=...
-export GEMINI_MODEL=gemini-2.5-flash   # optional
+export GEMINI_MODEL=gemini-3.5-flash-lite   # optional; default in this repo
 truthvis evaluate --backend gemini --out outputs
 truthvis report --out outputs
 ```
@@ -69,16 +69,41 @@ Responses are cached under `outputs/eval/cache/` (gitignored). Evaluate also run
 
 ## Results
 
-Numbers below are from `scripts/demo.sh` / `truthvis evaluate --backend mock` on the committed 50-task set (seed 42). The mock backend measures pixels. It is not a multimodal model. Gemini and OpenAI were **not run** in this environment. Their cells are empty on purpose.
+All figures below are from the committed 50-task set (seed 42). Graph and pixel oracles, repeatability, and mutation checks are unchanged. The **Gemini** rows are a real `gemini-3.5-flash-lite` run (`truthvis evaluate --backend gemini --model gemini-3.5-flash-lite`). The **mock** rows are the offline pixel measurer, not a multimodal model. OpenAI-compatible models were not run.
 
 | Backend | Image | Correct | Accuracy |
 | --- | --- | ---: | ---: |
+| Gemini (`gemini-3.5-flash-lite`) | with image | 47/50 | 94.0% |
+| Gemini (`gemini-3.5-flash-lite`) | no image | 3/50 | 6.0% |
 | mock (`mock-pixel-1`) | with image | 40/50 | 80.0% |
 | mock (`mock-pixel-1`) | no image | 9/50 | 18.0% |
-| Gemini | with image | — | not run (no `GEMINI_API_KEY`) |
 | OpenAI-compatible | with image | — | not run (no `OPENAI_API_KEY`) |
 
-Mock accuracy by template (with image):
+Gemini accuracy by template:
+
+| Template | With image | No image |
+| --- | ---: | ---: |
+| bar_tallest | 6/6 (100.0%) | 0/6 (0.0%) |
+| bar_shortest | 6/6 (100.0%) | 0/6 (0.0%) |
+| bar_value | 5/5 (100.0%) | 0/5 (0.0%) |
+| line_max | 6/6 (100.0%) | 0/6 (0.0%) |
+| pie_largest | 6/6 (100.0%) | 0/6 (0.0%) |
+| table_cell | 4/4 (100.0%) | 0/4 (0.0%) |
+| spatial_relation | 5/5 (100.0%) | 3/5 (60.0%) |
+| count_objects | 5/6 (83.3%) | 0/6 (0.0%) |
+| gauge_read | 4/6 (66.7%) | 0/6 (0.0%) |
+
+Gemini by difficulty (with image): easy 15/16 (93.8%), medium 15/16 (93.8%), hard 17/18 (94.4%). Without the image: easy 0/16 (0.0%), medium 1/16 (6.2%), hard 2/18 (11.1%). The three no-image hits were all yes/no spatial questions, where chance is 50%.
+
+The three with-image misses:
+
+- `tv-42-0004` (`gauge_read`, medium): analog gauge, true value 13, model answered 20.
+- `tv-42-0026` (`gauge_read`, hard): analog gauge, true value 7, model answered 17.
+- `tv-42-0020` (`count_objects`, easy): two orange circles were present; the model answered 3.
+
+Charts, tables, and spatial items were all correct when the image was shown. The 88-point gap between the with-image and no-image scores shows the questions are not answered from the text alone.
+
+Mock accuracy by template (with image), from `scripts/demo.sh`:
 
 | Template | Correct | Accuracy |
 | --- | ---: | ---: |
@@ -100,8 +125,8 @@ Validation evidence in `outputs/evidence/`:
 | `repeatability.json` | Regenerating seed 42 reproduced all 50 PNG SHA-256 hashes. |
 | `mutation.json` | A replaced answer and a whitened image were both caught. |
 | `diversity.json` | 9 templates, 3 difficulties, 7 scene families, 0 identical images, 0 identical scene graphs. |
-| `no_image_baseline.json` | Mock, question text only: 9/50 (18.0%). |
-| `real_models.json` | Gemini and OpenAI marked `not_run`. No invented scores. |
+| `no_image_baseline.json` | Gemini `gemini-3.5-flash-lite`, question text only: 3/50 (6.0%). With image: 47/50 (94.0%). |
+| `real_models.json` | Gemini run recorded. OpenAI marked `not_run`. No invented scores. |
 
 ## What a task contains
 

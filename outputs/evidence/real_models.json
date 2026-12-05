@@ -1,8 +1,170 @@
 {
   "gemini": {
-    "accuracy": null,
-    "reason": "Not run in this environment. Set GEMINI_API_KEY and run truthvis evaluate --backend gemini.",
-    "status": "not_run"
+    "accuracy": 0.94,
+    "by_difficulty": {
+      "easy": {
+        "accuracy": 0.9375,
+        "correct": 15,
+        "n": 16
+      },
+      "hard": {
+        "accuracy": 0.9444444444444444,
+        "correct": 17,
+        "n": 18
+      },
+      "medium": {
+        "accuracy": 0.9375,
+        "correct": 15,
+        "n": 16
+      }
+    },
+    "by_template": {
+      "bar_shortest": {
+        "accuracy": 1.0,
+        "correct": 6,
+        "n": 6
+      },
+      "bar_tallest": {
+        "accuracy": 1.0,
+        "correct": 6,
+        "n": 6
+      },
+      "bar_value": {
+        "accuracy": 1.0,
+        "correct": 5,
+        "n": 5
+      },
+      "count_objects": {
+        "accuracy": 0.8333333333333334,
+        "correct": 5,
+        "n": 6
+      },
+      "gauge_read": {
+        "accuracy": 0.6666666666666666,
+        "correct": 4,
+        "n": 6
+      },
+      "line_max": {
+        "accuracy": 1.0,
+        "correct": 6,
+        "n": 6
+      },
+      "pie_largest": {
+        "accuracy": 1.0,
+        "correct": 6,
+        "n": 6
+      },
+      "spatial_relation": {
+        "accuracy": 1.0,
+        "correct": 5,
+        "n": 5
+      },
+      "table_cell": {
+        "accuracy": 1.0,
+        "correct": 4,
+        "n": 4
+      }
+    },
+    "correct": 47,
+    "failures": [
+      {
+        "answer": "13",
+        "difficulty": "medium",
+        "id": "tv-42-0004",
+        "prediction": "20",
+        "question": "What value does the gauge show?",
+        "template": "gauge_read"
+      },
+      {
+        "answer": "2",
+        "difficulty": "easy",
+        "id": "tv-42-0020",
+        "prediction": "3",
+        "question": "How many orange circles are in the image?",
+        "template": "count_objects"
+      },
+      {
+        "answer": "7",
+        "difficulty": "hard",
+        "id": "tv-42-0026",
+        "prediction": "17",
+        "question": "What value does the gauge show?",
+        "template": "gauge_read"
+      }
+    ],
+    "model": "gemini-3.5-flash-lite",
+    "n": 50,
+    "no_image": {
+      "accuracy": 0.06,
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 16
+        },
+        "hard": {
+          "accuracy": 0.1111111111111111,
+          "correct": 2,
+          "n": 18
+        },
+        "medium": {
+          "accuracy": 0.0625,
+          "correct": 1,
+          "n": 16
+        }
+      },
+      "by_template": {
+        "bar_shortest": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 6
+        },
+        "bar_tallest": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 6
+        },
+        "bar_value": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 5
+        },
+        "count_objects": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 6
+        },
+        "gauge_read": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 6
+        },
+        "line_max": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 6
+        },
+        "pie_largest": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 6
+        },
+        "spatial_relation": {
+          "accuracy": 0.6,
+          "correct": 3,
+          "n": 5
+        },
+        "table_cell": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 4
+        }
+      },
+      "correct": 3,
+      "n": 50
+    },
+    "no_image_accuracy": 0.06,
+    "status": "ran"
   },
   "openai": {
     "accuracy": null,

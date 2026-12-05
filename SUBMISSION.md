@@ -1,6 +1,6 @@
 # Submission paste sheet
 
-Copy each block into the matching form field. Scores in the validation block are from the mock backend and the checkers in this repository. Gemini and OpenAI were not run.
+Copy each block into the matching form field. Checker scores and mock rows are from this repository. Gemini `gemini-3.5-flash-lite` scores are from a real run on the committed 50-task set. OpenAI was not run.
 
 ## Project title
 
@@ -37,7 +37,9 @@ On the committed 50-task set (seed 42), covering all 9 templates and 3 difficult
 - Diversity: 0 identical PNGs and 0 identical scene graphs.
 - Offline mock, with image: 40/50 (80.0%). It scores 100% on pixel-checked templates and 0% on line maxima and table cells, because the mock does not read text.
 - Offline mock, no image: 9/50 (18.0%).
-- Gemini and OpenAI-compatible models: not run. No scores are claimed for them. Run `truthvis evaluate --backend gemini` or `--backend openai` after exporting the key in `.env.example`.
+- Gemini `gemini-3.5-flash-lite`, with image: 47/50 (94.0%). Misses: two analog gauges (`tv-42-0004` predicted 20 instead of 13; `tv-42-0026` predicted 17 instead of 7) and one count (`tv-42-0020` predicted 3 orange circles instead of 2).
+- Gemini `gemini-3.5-flash-lite`, no image: 3/50 (6.0%). The three hits were yes/no spatial questions.
+- OpenAI-compatible models: not run. No scores are claimed for them.
 
 Evidence files: `outputs/evidence/oracle_score.json`, `repeatability.json`, `mutation.json`, `diversity.json`, `no_image_baseline.json`, `real_models.json`. Human-readable report: `outputs/eval/report.md` and `outputs/eval/dashboard.html`. Tests: `python -m pytest` (20 passed, no API keys).
 

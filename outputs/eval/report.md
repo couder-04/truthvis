@@ -1,13 +1,13 @@
 # TruthVis evaluation report
 
-Backend `mock` (`mock-pixel-1`) on 50 tasks.
+Backend `gemini` (`gemini-3.5-flash-lite`) on 50 tasks.
 
 ## Accuracy
 
 | Setting | Correct | Accuracy |
 | --- | ---: | ---: |
-| With image | 40/50 | 80.0% |
-| No image (question text only) | 9/50 | 18.0% |
+| With image | 47/50 | 94.0% |
+| No image (question text only) | 3/50 | 6.0% |
 
 The no-image row is a control. A system that ignores the picture should land near that row.
 
@@ -18,11 +18,11 @@ The no-image row is a control. A system that ignores the picture should land nea
 | bar_tallest | 2/2 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |
 | bar_shortest | 2/2 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |
 | bar_value | 1/1 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |
-| line_max | 0/2 (0.0%) | 0/2 (0.0%) | 0/2 (0.0%) |
+| line_max | 2/2 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |
 | pie_largest | 2/2 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |
-| table_cell | 0/1 (0.0%) | 0/1 (0.0%) | 0/2 (0.0%) |
-| gauge_read | 2/2 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |
-| count_objects | 2/2 (100.0%) | 2/2 (100.0%) | 2/2 (100.0%) |
+| table_cell | 1/1 (100.0%) | 1/1 (100.0%) | 2/2 (100.0%) |
+| gauge_read | 2/2 (100.0%) | 1/2 (50.0%) | 1/2 (50.0%) |
+| count_objects | 1/2 (50.0%) | 2/2 (100.0%) | 2/2 (100.0%) |
 | spatial_relation | 2/2 (100.0%) | 1/1 (100.0%) | 2/2 (100.0%) |
 
 
@@ -33,20 +33,20 @@ The no-image row is a control. A system that ignores the picture should land nea
 | bar_tallest | 6/6 | 100.0% |
 | bar_shortest | 6/6 | 100.0% |
 | bar_value | 5/5 | 100.0% |
-| line_max | 0/6 | 0.0% |
+| line_max | 6/6 | 100.0% |
 | pie_largest | 6/6 | 100.0% |
-| table_cell | 0/4 | 0.0% |
-| gauge_read | 6/6 | 100.0% |
-| count_objects | 6/6 | 100.0% |
+| table_cell | 4/4 | 100.0% |
+| gauge_read | 4/6 | 66.7% |
+| count_objects | 5/6 | 83.3% |
 | spatial_relation | 5/5 | 100.0% |
 
 ### By difficulty
 
 | Difficulty | Correct | Accuracy |
 | --- | ---: | ---: |
-| easy | 13/16 | 81.2% |
-| medium | 13/16 | 81.2% |
-| hard | 14/18 | 77.8% |
+| easy | 15/16 | 93.8% |
+| medium | 15/16 | 93.8% |
+| hard | 17/18 | 94.4% |
 
 ## Validation
 
@@ -58,22 +58,15 @@ The no-image row is a control. A system that ignores the picture should land nea
 
 ## Real multimodal models
 
-- `gemini`: Not run in this environment. Set GEMINI_API_KEY and run truthvis evaluate --backend gemini.
+- `gemini` (gemini-3.5-flash-lite): 94.0% with image on 50 tasks; no image 6.0%.
 - `openai`: Not run in this environment. Set OPENAI_API_KEY and OPENAI_BASE_URL, then run truthvis evaluate --backend openai.
 
-Mock scores are measurements of the offline pixel backend. They are not Gemini or OpenAI scores.
+The table at the top is the backend named in this report. Mock scores, when present, come from the offline pixel backend and are not Gemini or OpenAI scores.
 
 ## Sample failures
 
 | Id | Template | Difficulty | Expected | Predicted |
 | --- | --- | --- | --- | --- |
-| tv-42-0000 | table_cell | medium | 30 | unknown |
-| tv-42-0002 | line_max | easy | 70 | unknown |
-| tv-42-0007 | line_max | medium | 70 | unknown |
-| tv-42-0008 | table_cell | easy | 18 | unknown |
-| tv-42-0010 | line_max | hard | 55 | unknown |
-| tv-42-0017 | table_cell | hard | 82 | unknown |
-| tv-42-0027 | line_max | easy | 57 | unknown |
-| tv-42-0030 | line_max | medium | 59 | unknown |
-| tv-42-0040 | table_cell | hard | 30 | unknown |
-| tv-42-0047 | line_max | hard | 53 | unknown |
+| tv-42-0004 | gauge_read | medium | 13 | 20 |
+| tv-42-0020 | count_objects | easy | 2 | 3 |
+| tv-42-0026 | gauge_read | hard | 7 | 17 |

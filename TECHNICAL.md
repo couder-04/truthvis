@@ -27,9 +27,19 @@ The sample (seed 42, n = 50) spans all 9 templates, all 3 difficulties, and 7 fa
 
 ## Findings and limitations
 
-The offline mock is a pixel measurer with the color legend, not a VLM. On this sample it scores **40/50 (80.0%)** with the image and **9/50 (18.0%)** without it. It is perfect on every pixel-checked template and scores 0/6 on line maxima and 0/4 on table cells, which matches the missing OCR. The no-image gap is evidence that the questions carry the answer in the picture. These figures are mock measurements. Gemini and OpenAI-compatible runs were not executed here; `outputs/evidence/real_models.json` records that explicitly. No model score was filled in.
+A real run of **Gemini `gemini-3.5-flash-lite`** on the same 50-task set scored **47/50 (94.0%)** with the image and **3/50 (6.0%)** with the question text only. Zero API errors. By difficulty with the image the scores were almost flat: easy 15/16 (93.8%), medium 15/16 (93.8%), hard 17/18 (94.4%). Without the image: easy 0/16, medium 1/16 (6.2%), hard 2/18 (11.1%).
 
-Limitations: the set is synthetic charts and diagrams, not photographs. Pixel checks are not used for lines and tables. Gauge scoring allows ±2 because the needle is continuous. PNG hashes are stable inside the pinned Matplotlib, NumPy, and Pillow versions; another FreeType build can change them, which is why `verify` regenerates in the same environment. Hard-mode colors are close for a person and still separable by a threshold, so the pixel checker is not a substitute for a model on that knob. The useful next measurement is a real multimodal run through the same harness.
+With the image, every bar, line, pie, table, and spatial item was correct (38/38). The misses were:
+
+- `tv-42-0004` (`gauge_read`, medium): analog needle, true value 13, model answered 20 (outside the ±2 gauge tolerance).
+- `tv-42-0026` (`gauge_read`, hard): analog needle, true value 7, model answered 17.
+- `tv-42-0020` (`count_objects`, easy): two orange circles plus other shapes; the model answered 3.
+
+So gauge reading was 4/6 (66.7%) and counting was 5/6 (83.3%). The no-image control was 0% on every template except spatial yes/no questions (3/5, 60.0%), which is consistent with chance on a binary item rather than text leakage. The 88-point with-image versus no-image gap is the evidence that the questions need the picture.
+
+The offline mock, a pixel measurer rather than a VLM, still scores **40/50 (80.0%)** with the image and **9/50 (18.0%)** without it. It is perfect on every pixel-checked template and scores 0/6 on line maxima and 0/4 on table cells, which matches the missing OCR. OpenAI-compatible models were not run; that is recorded in `outputs/evidence/real_models.json`.
+
+Limitations: the set is synthetic charts and diagrams, not photographs. Pixel checks are not used for lines and tables. Gauge scoring allows ±2 because the needle is continuous, and analog needle reading is still the weakest Gemini skill on this set. PNG hashes are stable inside the pinned Matplotlib, NumPy, and Pillow versions; another FreeType build can change them, which is why `verify` regenerates in the same environment. Hard-mode colors are close for a person and still separable by a threshold, so the pixel checker is not a substitute for a model on that knob.
 
 ## Stack
 

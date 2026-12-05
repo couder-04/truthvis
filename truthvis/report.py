@@ -144,16 +144,18 @@ def _markdown(with_image, no_image, oracle, repeatability, mutation, diversity, 
             if row.get("status") == "not_run" or row.get("accuracy") is None:
                 lines.append(f"- `{name}`: {row.get('reason', 'not run')}")
             else:
+                no_acc = row.get("no_image_accuracy")
+                extra = f"; no image {_pct(no_acc)}" if no_acc is not None else ""
                 lines.append(
                     f"- `{name}` ({row.get('model', '')}): {_pct(row.get('accuracy'))} "
-                    f"on {row.get('n')} tasks."
+                    f"with image on {row.get('n')} tasks{extra}."
                 )
     else:
         lines.append("- No real-model run is recorded. Scores above are from the backend named in this report.")
     lines.extend(
         [
             "",
-            "Mock scores are measurements of the offline pixel backend. They are not Gemini or OpenAI scores.",
+            "The table at the top is the backend named in this report. Mock scores, when present, come from the offline pixel backend and are not Gemini or OpenAI scores.",
             "",
             "## Sample failures",
             "",

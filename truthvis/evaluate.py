@@ -3,6 +3,9 @@
 from __future__ import annotations
 
 import hashlib
+import os
+import re
+import time
 import json
 from pathlib import Path
 
@@ -10,6 +13,16 @@ from truthvis.backends import make_backend
 from truthvis.generate import load_tasks
 from truthvis.grader import grade
 from truthvis.spec import DIFFICULTIES, TEMPLATES
+
+_SECRET_RE = re.compile(r"AIza[0-9A-Za-z_-]{10,}")
+_KEY_QUERY_RE = re.compile(r"(?i)(api[_-]?key|key|token|bearer)(=|: *|%3D)[^\s&'\"]+")
+
+
+def _scrub(text: str) -> str:
+    text = _SECRET_RE.sub("[REDACTED]", text)
+    return _KEY_QUERY_RE.sub(r"\1=[REDACTED]", text)
+
+
 
 
 def _sha256(path: Path) -> str:
@@ -57,14 +70,19 @@ def _matrix(items: list[dict]) -> dict[str, dict[str, dict]]:
 
 def run_backend(backend, tasks: list[dict], out_dir: Path, with_image: bool, cache_dir: Path) -> dict:
     items = []
-    for task in tasks:
+    mode = "with_image" if with_image else "no_image"
+    print(f"Evaluating {backend.name} ({backend.model}) {mode} on {len(tasks)} tasks", flush=True)
+    for index, task in enumerate(tasks, start=1):
+        print(f"  {mode} {index}/{len(tasks)} {task['id']}", flush=True)
         image_path = out_dir / task["image"]
         image_sha = _sha256(image_path) if with_image else "none"
         cache = _cache_path(cache_dir, backend.name, backend.model, with_image, task["question"], image_sha)
+        cached = None
         if cache.exists():
             cached = json.loads(cache.read_text(encoding="utf-8"))
+        if cached and not cached.get("error"):
             prediction = cached["prediction"]
-            error = cached.get("error")
+            error = None
         else:
             error = None
             try:
@@ -75,7 +93,7 @@ def run_backend(backend, tasks: list[dict], out_dir: Path, with_image: bool, cac
                 )
             except Exception as exc:  # noqa: BLE001 - record and continue the sweep
                 prediction = ""
-                error = f"{type(exc).__name__}: {exc}"
+                error = _scrub(f"{type(exc).__name__}: {exc}")
             cache.parent.mkdir(parents=True, exist_ok=True)
             cache.write_text(
                 json.dumps(
@@ -91,6 +109,8 @@ def run_backend(backend, tasks: list[dict], out_dir: Path, with_image: bool, cac
                 + "\n",
                 encoding="utf-8",
             )
+            if getattr(backend, "name", "") != "mock":
+                time.sleep(float(os.environ.get("TRUTHVIS_CALL_DELAY", "4")))
         correct = grade(prediction, task) if not error else False
         items.append(
             {
@@ -190,11 +210,38 @@ def _write_real_model_placeholders(path: Path, ran_backend: str, with_image: dic
         ),
     }
     if ran_backend in payload:
-        payload[ran_backend] = {
-            "accuracy": with_image["accuracy"],
-            "model": with_image["model"],
-            "n": with_image["n"],
-            "no_image_accuracy": no_image["accuracy"],
-            "status": "ran",
-        }
+        payload[ran_backend] = _real_model_record(with_image, no_image)
     _write(path, payload)
+
+
+def _real_model_record(with_image: dict, no_image: dict) -> dict:
+    failures = [
+        {
+            "answer": item["answer"],
+            "difficulty": item["difficulty"],
+            "id": item["id"],
+            "prediction": item["prediction"],
+            "question": item["question"],
+            "template": item["template"],
+        }
+        for item in with_image["items"]
+        if not item["correct"]
+    ]
+    return {
+        "accuracy": with_image["accuracy"],
+        "by_difficulty": with_image["by_difficulty"],
+        "by_template": with_image["by_template"],
+        "correct": with_image["correct"],
+        "failures": failures,
+        "model": with_image["model"],
+        "n": with_image["n"],
+        "no_image": {
+            "accuracy": no_image["accuracy"],
+            "by_difficulty": no_image["by_difficulty"],
+            "by_template": no_image["by_template"],
+            "correct": no_image["correct"],
+            "n": no_image["n"],
+        },
+        "no_image_accuracy": no_image["accuracy"],
+        "status": "ran",
+    }

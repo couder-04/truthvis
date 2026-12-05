@@ -1,27 +1,27 @@
 {
-  "accuracy": 0.18,
-  "backend": "mock",
+  "accuracy": 0.06,
+  "backend": "gemini",
   "by_difficulty": {
     "easy": {
-      "accuracy": 0.25,
-      "correct": 4,
+      "accuracy": 0.0,
+      "correct": 0,
       "n": 16
     },
     "hard": {
-      "accuracy": 0.05555555555555555,
-      "correct": 1,
+      "accuracy": 0.1111111111111111,
+      "correct": 2,
       "n": 18
     },
     "medium": {
-      "accuracy": 0.25,
-      "correct": 4,
+      "accuracy": 0.0625,
+      "correct": 1,
       "n": 16
     }
   },
   "by_template": {
     "bar_shortest": {
-      "accuracy": 0.5,
-      "correct": 3,
+      "accuracy": 0.0,
+      "correct": 0,
       "n": 6
     },
     "bar_tallest": {
@@ -35,13 +35,13 @@
       "n": 5
     },
     "count_objects": {
-      "accuracy": 0.16666666666666666,
-      "correct": 1,
+      "accuracy": 0.0,
+      "correct": 0,
       "n": 6
     },
     "gauge_read": {
-      "accuracy": 0.16666666666666666,
-      "correct": 1,
+      "accuracy": 0.0,
+      "correct": 0,
       "n": 6
     },
     "line_max": {
@@ -55,8 +55,8 @@
       "n": 6
     },
     "spatial_relation": {
-      "accuracy": 0.8,
-      "correct": 4,
+      "accuracy": 0.6,
+      "correct": 3,
       "n": 5
     },
     "table_cell": {
@@ -65,10 +65,10 @@
       "n": 4
     }
   },
-  "correct": 9,
-  "model": "mock-pixel-1",
+  "correct": 3,
+  "model": "gemini-3.5-flash-lite",
   "n": 50,
-  "note": "No-image baseline from the same backend. The model sees only the question text. This file records a real run of that baseline. It is not a stand-in for a different model. The mock backend is a pixel measurer, not a multimodal AI model.",
+  "note": "No-image baseline from the same backend. The model sees only the question text. This file records a real run of that baseline. It is not a stand-in for a different model.",
   "with_image": false,
-  "with_image_accuracy": 0.8
+  "with_image_accuracy": 0.94
 }

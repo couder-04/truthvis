@@ -9,6 +9,7 @@ from __future__ import annotations
 import base64
 import json
 import os
+import time
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -21,6 +22,13 @@ PROMPT = (
     "No explanation.\n"
     "Question: {question}"
 )
+
+
+
+def _retryable(exc: Exception) -> bool:
+    text = f"{type(exc).__name__}: {exc}".lower()
+    markers = ("429", "500", "502", "503", "504", "resource exhausted", "unavailable", "timeout", "timed out", "temporarily")
+    return any(marker in text for marker in markers)
 
 
 class BackendError(RuntimeError):
@@ -56,7 +64,7 @@ class GeminiBackend:
     def __init__(self, model: str | None = None) -> None:
         if not os.environ.get("GEMINI_API_KEY"):
             raise BackendError("GEMINI_API_KEY is not set")
-        self.model = model or os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+        self.model = model or os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     def answer(self, question: str, image_path: Path | None, task: dict | None = None) -> str:
         from google import genai
@@ -69,8 +77,17 @@ class GeminiBackend:
                 0,
                 types.Part.from_bytes(data=Path(image_path).read_bytes(), mime_type="image/png"),
             )
-        response = client.models.generate_content(model=self.model, contents=parts)
-        return (response.text or "").strip()
+        last_error: Exception | None = None
+        for attempt in range(8):
+            try:
+                response = client.models.generate_content(model=self.model, contents=parts)
+                return (response.text or "").strip()
+            except Exception as exc:  # noqa: BLE001 - classify, then retry or re-raise
+                last_error = exc
+                if not _retryable(exc) or attempt == 7:
+                    raise
+                time.sleep(min(60.0, (2 ** attempt) + 0.5))
+        raise last_error  # pragma: no cover
 
 
 class OpenAIBackend:

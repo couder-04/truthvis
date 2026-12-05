@@ -1,20 +1,20 @@
 {
-  "accuracy": 0.8,
-  "backend": "mock",
+  "accuracy": 0.94,
+  "backend": "gemini",
   "by_difficulty": {
     "easy": {
-      "accuracy": 0.8125,
-      "correct": 13,
+      "accuracy": 0.9375,
+      "correct": 15,
       "n": 16
     },
     "hard": {
-      "accuracy": 0.7777777777777778,
-      "correct": 14,
+      "accuracy": 0.9444444444444444,
+      "correct": 17,
       "n": 18
     },
     "medium": {
-      "accuracy": 0.8125,
-      "correct": 13,
+      "accuracy": 0.9375,
+      "correct": 15,
       "n": 16
     }
   },
@@ -35,18 +35,18 @@
       "n": 5
     },
     "count_objects": {
-      "accuracy": 1.0,
-      "correct": 6,
+      "accuracy": 0.8333333333333334,
+      "correct": 5,
       "n": 6
     },
     "gauge_read": {
-      "accuracy": 1.0,
-      "correct": 6,
+      "accuracy": 0.6666666666666666,
+      "correct": 4,
       "n": 6
     },
     "line_max": {
-      "accuracy": 0.0,
-      "correct": 0,
+      "accuracy": 1.0,
+      "correct": 6,
       "n": 6
     },
     "pie_largest": {
@@ -60,22 +60,22 @@
       "n": 5
     },
     "table_cell": {
-      "accuracy": 0.0,
-      "correct": 0,
+      "accuracy": 1.0,
+      "correct": 4,
       "n": 4
     }
   },
-  "correct": 40,
+  "correct": 47,
   "items": [
     {
       "answer": "30",
-      "correct": false,
+      "correct": true,
       "difficulty": "medium",
       "error": null,
       "family": "table",
       "id": "tv-42-0000",
       "image": "images/tv-42-0000.png",
-      "prediction": "unknown",
+      "prediction": "30",
       "question": "What is the value in row South, column Winter?",
       "template": "table_cell"
     },
@@ -93,13 +93,13 @@
     },
     {
       "answer": "70",
-      "correct": false,
+      "correct": true,
       "difficulty": "easy",
       "error": null,
       "family": "line",
       "id": "tv-42-0002",
       "image": "images/tv-42-0002.png",
-      "prediction": "unknown",
+      "prediction": "70",
       "question": "What is the maximum value of series Alpha?",
       "template": "line_max"
     },
@@ -117,13 +117,13 @@
     },
     {
       "answer": "13",
-      "correct": true,
+      "correct": false,
       "difficulty": "medium",
       "error": null,
       "family": "gauge",
       "id": "tv-42-0004",
       "image": "images/tv-42-0004.png",
-      "prediction": "13",
+      "prediction": "20",
       "question": "What value does the gauge show?",
       "template": "gauge_read"
     },
@@ -153,25 +153,25 @@
     },
     {
       "answer": "70",
-      "correct": false,
+      "correct": true,
       "difficulty": "medium",
       "error": null,
       "family": "line",
       "id": "tv-42-0007",
       "image": "images/tv-42-0007.png",
-      "prediction": "unknown",
+      "prediction": "70",
       "question": "What is the maximum value of series Alpha?",
       "template": "line_max"
     },
     {
       "answer": "18",
-      "correct": false,
+      "correct": true,
       "difficulty": "easy",
       "error": null,
       "family": "table",
       "id": "tv-42-0008",
       "image": "images/tv-42-0008.png",
-      "prediction": "unknown",
+      "prediction": "18",
       "question": "What is the value in row East, column Spring?",
       "template": "table_cell"
     },
@@ -189,13 +189,13 @@
     },
     {
       "answer": "55",
-      "correct": false,
+      "correct": true,
       "difficulty": "hard",
       "error": null,
       "family": "line",
       "id": "tv-42-0010",
       "image": "images/tv-42-0010.png",
-      "prediction": "unknown",
+      "prediction": "55",
       "question": "What is the maximum value of series Alpha?",
       "template": "line_max"
     },
@@ -273,13 +273,13 @@
     },
     {
       "answer": "82",
-      "correct": false,
+      "correct": true,
       "difficulty": "hard",
       "error": null,
       "family": "table",
       "id": "tv-42-0017",
       "image": "images/tv-42-0017.png",
-      "prediction": "unknown",
+      "prediction": "82",
       "question": "What is the value in row North, column Annual?",
       "template": "table_cell"
     },
@@ -309,13 +309,13 @@
     },
     {
       "answer": "2",
-      "correct": true,
+      "correct": false,
       "difficulty": "easy",
       "error": null,
       "family": "count",
       "id": "tv-42-0020",
       "image": "images/tv-42-0020.png",
-      "prediction": "2",
+      "prediction": "3",
       "question": "How many orange circles are in the image?",
       "template": "count_objects"
     },
@@ -381,25 +381,25 @@
     },
     {
       "answer": "7",
-      "correct": true,
+      "correct": false,
       "difficulty": "hard",
       "error": null,
       "family": "gauge",
       "id": "tv-42-0026",
       "image": "images/tv-42-0026.png",
-      "prediction": "7",
+      "prediction": "17",
       "question": "What value does the gauge show?",
       "template": "gauge_read"
     },
     {
       "answer": "57",
-      "correct": false,
+      "correct": true,
       "difficulty": "easy",
       "error": null,
       "family": "line",
       "id": "tv-42-0027",
       "image": "images/tv-42-0027.png",
-      "prediction": "unknown",
+      "prediction": "57",
       "question": "What is the maximum value of series Alpha?",
       "template": "line_max"
     },
@@ -429,13 +429,13 @@
     },
     {
       "answer": "59",
-      "correct": false,
+      "correct": true,
       "difficulty": "medium",
       "error": null,
       "family": "line",
       "id": "tv-42-0030",
       "image": "images/tv-42-0030.png",
-      "prediction": "unknown",
+      "prediction": "59",
       "question": "What is the maximum value of series Alpha?",
       "template": "line_max"
     },
@@ -495,7 +495,7 @@
       "family": "gauge",
       "id": "tv-42-0035",
       "image": "images/tv-42-0035.png",
-      "prediction": "34",
+      "prediction": "35",
       "question": "What value does the gauge show?",
       "template": "gauge_read"
     },
@@ -549,13 +549,13 @@
     },
     {
       "answer": "30",
-      "correct": false,
+      "correct": true,
       "difficulty": "hard",
       "error": null,
       "family": "table",
       "id": "tv-42-0040",
       "image": "images/tv-42-0040.png",
-      "prediction": "unknown",
+      "prediction": "30",
       "question": "What is the value in row West, column Summer?",
       "template": "table_cell"
     },
@@ -615,7 +615,7 @@
       "family": "gauge",
       "id": "tv-42-0045",
       "image": "images/tv-42-0045.png",
-      "prediction": "51",
+      "prediction": "50",
       "question": "What value does the gauge show?",
       "template": "gauge_read"
     },
@@ -633,13 +633,13 @@
     },
     {
       "answer": "53",
-      "correct": false,
+      "correct": true,
       "difficulty": "hard",
       "error": null,
       "family": "line",
       "id": "tv-42-0047",
       "image": "images/tv-42-0047.png",
-      "prediction": "unknown",
+      "prediction": "53",
       "question": "What is the maximum value of series Alpha?",
       "template": "line_max"
     },
@@ -722,8 +722,8 @@
     },
     "count_objects": {
       "easy": {
-        "accuracy": 1.0,
-        "correct": 2,
+        "accuracy": 0.5,
+        "correct": 1,
         "n": 2
       },
       "hard": {
@@ -744,30 +744,30 @@
         "n": 2
       },
       "hard": {
-        "accuracy": 1.0,
-        "correct": 2,
+        "accuracy": 0.5,
+        "correct": 1,
         "n": 2
       },
       "medium": {
-        "accuracy": 1.0,
-        "correct": 2,
+        "accuracy": 0.5,
+        "correct": 1,
         "n": 2
       }
     },
     "line_max": {
       "easy": {
-        "accuracy": 0.0,
-        "correct": 0,
+        "accuracy": 1.0,
+        "correct": 2,
         "n": 2
       },
       "hard": {
-        "accuracy": 0.0,
-        "correct": 0,
+        "accuracy": 1.0,
+        "correct": 2,
         "n": 2
       },
       "medium": {
-        "accuracy": 0.0,
-        "correct": 0,
+        "accuracy": 1.0,
+        "correct": 2,
         "n": 2
       }
     },
@@ -807,23 +807,23 @@
     },
     "table_cell": {
       "easy": {
-        "accuracy": 0.0,
-        "correct": 0,
+        "accuracy": 1.0,
+        "correct": 1,
         "n": 1
       },
       "hard": {
-        "accuracy": 0.0,
-        "correct": 0,
+        "accuracy": 1.0,
+        "correct": 2,
         "n": 2
       },
       "medium": {
-        "accuracy": 0.0,
-        "correct": 0,
+        "accuracy": 1.0,
+        "correct": 1,
         "n": 1
       }
     }
   },
-  "model": "mock-pixel-1",
+  "model": "gemini-3.5-flash-lite",
   "n": 50,
   "with_image": true
 }

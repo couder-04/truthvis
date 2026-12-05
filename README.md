@@ -30,6 +30,29 @@ That generates 50 tasks from seed 42, checks them, scores the mock backend with 
 - `outputs/eval/dashboard.html`
 - `outputs/evidence/`
 
+## Run with Docker
+
+The image installs the pinned dependencies and, by default, runs the pytest suite plus the offline (no-key) pipeline. No API key is baked into the image.
+
+```bash
+docker build -t truthvis .
+docker run --rm -v "$PWD/docker-outputs:/app/outputs" truthvis
+```
+
+Mount a separate host directory (as above), not the committed `outputs/` folder, so a mock run does not overwrite the recorded Gemini report.
+
+To optionally score Gemini, pass the key at run time only:
+
+```bash
+docker run --rm \
+  -e GEMINI_API_KEY \
+  -e GEMINI_MODEL=gemini-3.5-flash-lite \
+  -v "$PWD/docker-outputs:/app/outputs" \
+  truthvis
+```
+
+`-e GEMINI_API_KEY` forwards the variable from your shell. Do not write the key into the Dockerfile, a compose file, or the image.
+
 ## Commands
 
 ```bash

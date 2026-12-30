@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="TruthVis: Do vision models really look at the picture?" /></p>
+
 # TruthVis
 
 TruthVis builds synthetic visual questions whose answers are known before any model sees the image. A second checker recomputes each answer from the scene graph, and a pixel measurement agrees on the templates where that measurement is reliable. The same harness then scores a multimodal model, including a no-image control that shows the question cannot be answered from text alone.
